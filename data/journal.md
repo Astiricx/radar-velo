@@ -1,5 +1,28 @@
 # Journal de la veille quotidienne
 
+## Dimanche 29 novembre 2026
+
+- Canyon (neuf, lecture directe) : 18 vélos retenus pour analyse, dont 5 avec un prix barré. 122 vélos sur 3 pages de liste, 36 hors sujet (gravel, cadre seul, neuf non aéro…), 67 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 26 vélos retenus pour analyse, dont 8 avec un prix barré. 32 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 11 en promotion.
+- Rose (neuf, lecture directe) : 1 vélo retenu pour analyse, dont 1 avec un prix barré. 12 vélos en promotion, 3 de route, 1 dans le budget, 1 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 6 vélos retenus pour analyse, dont 6 avec un prix barré. 357 vélos de route sur 6 pages, 240 en Shimano Di2 ou Ultegra, 84 dans le budget, 20 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 19 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+3 nouvelles annonces analysées : 1 pertinente, 2 écartées.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **59** | [Trek Madone SL 7 8e Gen Shimano Ultegra Di2 12v Bontrager Aeolus Pro 51 Gloss Fury Red Matte Deep Smoke 2026](https://www.materiel-velo.com/1888046-velo-route-trek-madone-sl-7-8e-gen-shimano-ultegra-di2-12v-bontrager-aeolus-pro-51-gloss-fury-red-matte-deep-smoke-2026.html) | 4 890 € | M | Ultegra Di2 | Hors zone | Livraison Materiel-velo.com | Materiel-velo.com |
+
+Écartées :
+
+- [Focus Izalco Max 9.7 Shimano Ultegra Di2 12v Soothbrush 2026](https://www.materiel-velo.com/1891608-velo-route-focus-izalco-max-97-shimano-ultegra-di2-12v-soothbrush-2026.html), 4 499 € : Taille XS incompatible
+- [Ridley Falcn Shimano 105 Di2 12v 4ZA Skiron CR38 FAL01Cs Aqualand Cameleon](https://www.materiel-velo.com/1888216-velo-route-ridley-falcn-shimano-105-di2-12v-4za-skiron-cr38-fal01cs-aqualand-cameleon.html), 3 490 € : Taille S incompatible
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Samedi 28 novembre 2026
 
 - Canyon (neuf, lecture directe) : 20 vélos retenus pour analyse, dont 5 avec un prix barré. 130 vélos sur 3 pages de liste, 41 hors sujet (gravel, cadre seul, neuf non aéro…), 68 hors budget, 2 fiches ouvertes pour le stock par taille.
