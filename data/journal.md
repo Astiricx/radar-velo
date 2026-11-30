@@ -1,5 +1,23 @@
 # Journal de la veille quotidienne
 
+## Lundi 30 novembre 2026
+
+- Canyon (neuf, lecture directe) : 16 vélos retenus pour analyse, dont 5 avec un prix barré. 112 vélos sur 3 pages de liste, 35 hors sujet (gravel, cadre seul, neuf non aéro…), 60 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 27 vélos retenus pour analyse, dont 8 avec un prix barré. 33 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 11 en promotion.
+- Rose (neuf, lecture directe) : 1 vélo retenu pour analyse, dont 1 avec un prix barré. 11 vélos en promotion, 2 de route, 1 dans le budget, 1 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 6 vélos retenus pour analyse, dont 6 avec un prix barré. 356 vélos de route sur 6 pages, 239 en Shimano Di2 ou Ultegra, 84 dans le budget, 20 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 19 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+1 nouvelle annonce analysée : 0 pertinente, 1 écartée.
+
+Écartées :
+
+- [Vélo de Ville Électrique Orbea Diem 20 Shimano Nexus Inter-5 5V Courroie 630 Wh 700 mm Gris Glitter Anthracite 2025](https://www.alltricks.fr/F-187976-velo-ville_voyage_vtc/P-2821094-velo_de_ville_electrique_orbea_diem_20_shimano_nexus_inter_5_5v_courroie_630_wh_700_mm_gris_glitter_anthracite_2025), 4 599 € : Groupe non retenu (Autre groupe)
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Dimanche 29 novembre 2026
 
 - Canyon (neuf, lecture directe) : 18 vélos retenus pour analyse, dont 5 avec un prix barré. 122 vélos sur 3 pages de liste, 36 hors sujet (gravel, cadre seul, neuf non aéro…), 67 hors budget, 2 fiches ouvertes pour le stock par taille.

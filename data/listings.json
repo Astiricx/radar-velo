@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "criteria": {
     "budgetMax": 4500,
     "sizes": [
@@ -13,7 +13,7 @@
       "Saint-Nazaire et Loire-Atlantique (120 km autour de Saint-Nazaire)"
     ]
   },
-  "count": 2402,
+  "count": 2400,
   "retained": 612,
   "listings": [
     {
@@ -823,7 +823,7 @@
           "p": 3299
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 81,
       "zone": null,
@@ -4142,7 +4142,7 @@
       "type": "route",
       "size": "M",
       "price": 4299,
-      "description": "Vélo de route Trek Madone SL 7 Gen 8 carbone OCLV 900, Shimano Ultegra Di2 12 vitesses, roues carbone Aeolus Pro 51, aérodynamisme avancé, confort IsoFlow, performance course ultime dans son coloris Gloss Dark Star Matte Deep Smoke .",
+      "description": "Vélo de route Trek Madone SL 7 Gen 8 carbone OCLV 900, Shimano Ultegra Di2 12 vitesses, roues carbone Aeolus Pro 51, aérodynamisme avancé, confort IsoFlow, performance course ultime dans son coloris Gloss Dark Star Matte Deep Smoke .\n\nAutres coloris au même prix chez Materiel-velo.com.",
       "city": "Livraison Materiel-velo.com",
       "shipping": true,
       "publishedAt": "2026-11-23T08:00:00.000Z",
@@ -4170,7 +4170,7 @@
           "p": 4299
         }
       ],
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 71,
       "zone": null,
@@ -11693,7 +11693,7 @@
       "id": "ro-2726129",
       "source": "rose",
       "url": "https://www.rosebikes.fr/fr/p/rose-shave-ultegra-di2-2726129",
-      "image": "https://cdn.rosebikes.de/images/68B1A598E89963617233701CEC0C5A19.png?im=Resize=(600%2C600);BackgroundColor=ffffff",
+      "image": "https://cdn.rosebikes.de/images/246E3AA3C1BD0C75495A17A8B25499E1.png?im=Resize=(600%2C600);BackgroundColor=ffffff",
       "imageKind": "annonce",
       "title": "Rose Shave Ultegra Di2",
       "brand": "Vélo de route",
@@ -11736,7 +11736,7 @@
           "p": 4440
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 66,
       "zone": null,
@@ -12710,7 +12710,7 @@
           "p": 2700
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 65,
       "zone": null,
@@ -15950,7 +15950,7 @@
           "p": 3500
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 64,
       "zone": null,
@@ -27457,7 +27457,7 @@
           "p": 4299
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 61,
       "zone": null,
@@ -34760,7 +34760,7 @@
           "p": 4890
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -78192,7 +78192,7 @@
           "p": 3499
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 67,
       "zone": null,
@@ -80127,7 +80127,7 @@
           "p": 3500
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 66,
       "zone": null,
@@ -88738,7 +88738,7 @@
           "p": 3400
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 63,
       "zone": null,
@@ -93527,117 +93527,6 @@
         }
       ],
       "rejection": "Taille 53 incompatible"
-    },
-    {
-      "id": "cy-4276",
-      "source": "canyon",
-      "url": "https://www.canyon.com/fr-fr/endurace-cf-slx-7-di2/4276.html",
-      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1743687852/2026_FULL_endurace_cf-slx-7-di2_4276_R077_P11_kzk2f7",
-      "imageKind": "annonce",
-      "title": "Canyon Endurace CF SLX 7 Di2",
-      "brand": "Canyon",
-      "model": "Endurace CF SLX 7 Di2",
-      "year": 0,
-      "type": "route",
-      "size": "XS",
-      "price": 3299,
-      "description": "",
-      "city": "Livraison Canyon",
-      "shipping": true,
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "frame": "carbone",
-      "brakes": "disque",
-      "groupset": "105-di2",
-      "aero": false,
-      "powerMeter": false,
-      "wheelDepth": 0,
-      "extensions": "inconnu",
-      "condition": "neuf",
-      "batch": 0,
-      "toVerify": [
-        "Gamme du groupe Di2 non précisée (105, Ultegra ou Dura-Ace)",
-        "Type de freins non précisé"
-      ],
-      "firstSeen": "2026-11-25",
-      "market": "neuf",
-      "originalPrice": 3999,
-      "sizesInStock": [
-        "XS"
-      ],
-      "priceHistory": [
-        {
-          "d": "2026-11-25",
-          "p": 3299
-        }
-      ],
-      "lastSeen": "2026-11-27",
-      "parser": 5,
-      "score": 62,
-      "zone": null,
-      "distanceKm": null,
-      "scoreDetail": [
-        {
-          "label": "Prix",
-          "detail": "Sous ton budget idéal de 3 500 €",
-          "points": 25,
-          "max": 25
-        },
-        {
-          "label": "Remise",
-          "detail": "18 % de remise (prix barré 3 999 €)",
-          "points": 6,
-          "max": 10
-        },
-        {
-          "label": "Transmission",
-          "detail": "105 Di2",
-          "points": 9,
-          "max": 15
-        },
-        {
-          "label": "Cadre aéro",
-          "detail": "Cadre polyvalent",
-          "points": 2,
-          "max": 8
-        },
-        {
-          "label": "Capteur de puissance",
-          "detail": "Absent",
-          "points": 0,
-          "max": 10
-        },
-        {
-          "label": "Roues",
-          "detail": "Aluminium",
-          "points": 0,
-          "max": 8
-        },
-        {
-          "label": "Prolongateurs",
-          "detail": "Prolongateurs : à vérifier",
-          "points": 2,
-          "max": 6
-        },
-        {
-          "label": "Distance",
-          "detail": "Expédié par le vendeur",
-          "points": 7,
-          "max": 10
-        },
-        {
-          "label": "État et âge",
-          "detail": "Neuf, garantie constructeur",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Garantie et tranquillité",
-          "points": 8,
-          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
-          "max": 8
-        }
-      ],
-      "rejection": "Taille XS incompatible"
     },
     {
       "id": "bc-51897",
@@ -104874,7 +104763,7 @@
           "p": 3700
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 60,
       "zone": null,
@@ -109597,7 +109486,7 @@
           "p": 2799
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -109709,7 +109598,7 @@
           "p": 2800
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -110787,7 +110676,7 @@
           "p": 3000
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -111333,7 +111222,7 @@
           "p": 3200
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -111446,7 +111335,7 @@
           "p": 3200
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -113817,8 +113706,8 @@
         "XS",
         "S",
         "2XL",
-        "L",
         "2XS",
+        "L",
         "M"
       ],
       "priceHistory": [
@@ -113827,7 +113716,7 @@
           "p": 4799
         }
       ],
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -120835,7 +120724,7 @@
           "p": 3800
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 58,
       "zone": null,
@@ -121982,116 +121871,6 @@
         }
       ],
       "rejection": "Au-dessus du budget maximum (4 613 € pour 4 500 €)"
-    },
-    {
-      "id": "cy-2735",
-      "source": "canyon",
-      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7/2735.html",
-      "image": "",
-      "imageKind": "annonce",
-      "title": "Canyon Endurace CF 7",
-      "brand": "Canyon",
-      "model": "Endurace CF 7",
-      "year": 0,
-      "type": "route",
-      "size": "XL",
-      "price": 1599,
-      "description": "Shimano 105 R7000 GS, Fulcrum Racing 900 DB",
-      "city": "Livraison Canyon",
-      "shipping": true,
-      "publishedAt": "2026-11-24T08:00:00.000Z",
-      "frame": "carbone",
-      "brakes": "disque",
-      "groupset": "105",
-      "aero": false,
-      "powerMeter": false,
-      "wheelDepth": 0,
-      "extensions": "inconnu",
-      "condition": "neuf",
-      "batch": 0,
-      "toVerify": [
-        "Type de freins non précisé"
-      ],
-      "firstSeen": "2026-11-24",
-      "market": "neuf",
-      "originalPrice": 1999,
-      "sizesInStock": [
-        "XL"
-      ],
-      "priceHistory": [
-        {
-          "d": "2026-11-24",
-          "p": 1599
-        }
-      ],
-      "lastSeen": "2026-11-27",
-      "parser": 5,
-      "score": 57,
-      "zone": null,
-      "distanceKm": null,
-      "scoreDetail": [
-        {
-          "label": "Prix",
-          "detail": "Sous ton budget idéal de 3 500 €",
-          "points": 25,
-          "max": 25
-        },
-        {
-          "label": "Remise",
-          "detail": "20 % de remise (prix barré 1 999 €)",
-          "points": 6.7,
-          "max": 10
-        },
-        {
-          "label": "Transmission",
-          "detail": "105 mécanique",
-          "points": 3,
-          "max": 15
-        },
-        {
-          "label": "Cadre aéro",
-          "detail": "Cadre polyvalent",
-          "points": 2,
-          "max": 8
-        },
-        {
-          "label": "Capteur de puissance",
-          "detail": "Absent",
-          "points": 0,
-          "max": 10
-        },
-        {
-          "label": "Roues",
-          "detail": "Aluminium",
-          "points": 0,
-          "max": 8
-        },
-        {
-          "label": "Prolongateurs",
-          "detail": "Prolongateurs : à vérifier",
-          "points": 2,
-          "max": 6
-        },
-        {
-          "label": "Distance",
-          "detail": "Expédié par le vendeur",
-          "points": 7,
-          "max": 10
-        },
-        {
-          "label": "État et âge",
-          "detail": "Neuf, garantie constructeur",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Garantie et tranquillité",
-          "points": 8,
-          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
-          "max": 8
-        }
-      ],
-      "rejection": "Taille XL incompatible"
     },
     {
       "id": "bc-63249",
@@ -123815,116 +123594,6 @@
         }
       ],
       "rejection": "Hors de tes zones et à plus de 3 h de train (221 km de Saint-Nazaire), sans livraison"
-    },
-    {
-      "id": "cy-4598",
-      "source": "canyon",
-      "url": "https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-7-a.50/4598.html",
-      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1769082389/2026_FULL_ultimate_cf-sl-7-nwmn_4598_R101_P06_tlxrtm",
-      "imageKind": "annonce",
-      "title": "Canyon Ultimate CF 7 A.50",
-      "brand": "Canyon",
-      "model": "Ultimate CF 7 A.50",
-      "year": 0,
-      "type": "route",
-      "size": "2XL",
-      "price": 2599,
-      "description": "Shimano 105, Paire de roues carbone.",
-      "city": "Livraison Canyon",
-      "shipping": true,
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "frame": "carbone",
-      "brakes": "disque",
-      "groupset": "105",
-      "aero": false,
-      "powerMeter": false,
-      "wheelDepth": 40,
-      "extensions": "inconnu",
-      "condition": "neuf",
-      "batch": 0,
-      "toVerify": [
-        "Type de freins non précisé"
-      ],
-      "firstSeen": "2026-11-23",
-      "market": "neuf",
-      "originalPrice": 2699,
-      "sizesInStock": [
-        "2XL"
-      ],
-      "priceHistory": [
-        {
-          "d": "2026-11-23",
-          "p": 2599
-        }
-      ],
-      "lastSeen": "2026-11-27",
-      "parser": 5,
-      "score": 57,
-      "zone": null,
-      "distanceKm": null,
-      "scoreDetail": [
-        {
-          "label": "Prix",
-          "detail": "Sous ton budget idéal de 3 500 €",
-          "points": 25,
-          "max": 25
-        },
-        {
-          "label": "Remise",
-          "detail": "4 % de remise (prix barré 2 699 €)",
-          "points": 1.3,
-          "max": 10
-        },
-        {
-          "label": "Transmission",
-          "detail": "105 mécanique",
-          "points": 3,
-          "max": 15
-        },
-        {
-          "label": "Cadre aéro",
-          "detail": "Cadre polyvalent",
-          "points": 2,
-          "max": 8
-        },
-        {
-          "label": "Capteur de puissance",
-          "detail": "Absent",
-          "points": 0,
-          "max": 10
-        },
-        {
-          "label": "Roues",
-          "detail": "Carbone, jantes de 40 mm",
-          "points": 5,
-          "max": 8
-        },
-        {
-          "label": "Prolongateurs",
-          "detail": "Prolongateurs : à vérifier",
-          "points": 2,
-          "max": 6
-        },
-        {
-          "label": "Distance",
-          "detail": "Expédié par le vendeur",
-          "points": 7,
-          "max": 10
-        },
-        {
-          "label": "État et âge",
-          "detail": "Neuf, garantie constructeur",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Garantie et tranquillité",
-          "points": 8,
-          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
-          "max": 8
-        }
-      ],
-      "rejection": "Taille 2XL incompatible"
     },
     {
       "id": "bc-46862",
@@ -136581,7 +136250,7 @@
           "p": 3999
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 56,
       "zone": null,
@@ -142804,7 +142473,7 @@
       "description": "Shimano Ultegra Di2, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -142829,7 +142498,7 @@
           "p": 3599
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 55,
       "zone": null,
@@ -143165,7 +142834,7 @@
           "p": 3600
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 55,
       "zone": null,
@@ -148859,7 +148528,7 @@
           "p": 2100
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -149293,7 +148962,7 @@
           "p": 2200
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -150163,7 +149832,7 @@
           "p": 2400
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -151025,7 +150694,7 @@
           "p": 2599
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -152190,7 +151859,7 @@
       "description": "Shimano 105 Di2, DT Swiss P1800",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -152215,7 +151884,7 @@
           "p": 2949
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -152412,7 +152081,7 @@
       "description": "Shimano 105 Di2, DT Swiss P1800",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -152437,7 +152106,7 @@
           "p": 3049
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -154569,7 +154238,7 @@
       "description": "Shimano Ultegra Di2, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -154594,7 +154263,7 @@
           "p": 3699
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -167082,7 +166751,7 @@
           "p": 4199
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 53,
       "zone": null,
@@ -184903,7 +184572,7 @@
           "p": 4499
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 51,
       "zone": null,
@@ -206027,7 +205696,7 @@
           "p": 3899
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 48,
       "zone": null,
@@ -212706,7 +212375,7 @@
       "description": "SRAM Rival AXS Groupset, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -212731,7 +212400,7 @@
           "p": 3299
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 47,
       "zone": null,
@@ -220832,7 +220501,7 @@
       "description": "SRAM Rival AXS Groupset, NEWMEN Wheel Advanced G.34",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -220857,7 +220526,7 @@
           "p": 2849
         }
       ],
-      "lastSeen": "2026-11-27",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 46,
       "zone": null,
@@ -230345,7 +230014,7 @@
           "p": 4699
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 45,
       "zone": null,
@@ -238033,7 +237702,7 @@
           "p": 5200
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -238148,7 +237817,7 @@
           "p": 5700
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -238258,7 +237927,7 @@
           "p": 6799
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -243398,7 +243067,7 @@
       "description": "SRAM Rival AXS Groupset, WH ZIP 303 S 28 12X100 CL",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -243423,7 +243092,7 @@
           "p": 3799
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 42,
       "zone": null,
@@ -244271,7 +243940,7 @@
       "description": "",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -244296,7 +243965,7 @@
           "p": 4399
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 42,
       "zone": null,
@@ -249143,7 +248812,7 @@
           "p": 4500
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 40,
       "zone": null,
@@ -253419,6 +253088,118 @@
       "rejection": "Au-dessus du budget maximum (4 549 € pour 4 500 €)"
     },
     {
+      "id": "at-2821094",
+      "source": "alltricks",
+      "url": "https://www.alltricks.fr/F-187976-velo-ville_voyage_vtc/P-2821094-velo_de_ville_electrique_orbea_diem_20_shimano_nexus_inter_5_5v_courroie_630_wh_700_mm_gris_glitter_anthracite_2025",
+      "image": "https://product-cdn.alltricks.com/merch/405/704405/2704405/5446074.jpg",
+      "imageKind": "annonce",
+      "title": "Vélo de Ville Électrique Orbea Diem 20 Shimano Nexus Inter-5 5V Courroie 630 Wh 700 mm Gris Glitter Anthracite 2025",
+      "brand": "Orbea",
+      "model": "Ville Électrique Diem 20 Shimano Nexus Inter-5 5V Courroie 6",
+      "year": 2025,
+      "type": "route",
+      "size": "M",
+      "price": 4599,
+      "description": "Vélo neuf vendu par Alltricks. Tailles proposées : S (153-172 cm), M (164-183 cm), L (176-195 cm).",
+      "city": "Livraison Alltricks",
+      "shipping": true,
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "autre",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "neuf",
+      "batch": 0,
+      "toVerify": [
+        "Matériau du cadre non précisé",
+        "Type de freins non précisé"
+      ],
+      "firstSeen": "2026-11-30",
+      "market": "neuf",
+      "sizesInStock": [
+        "S",
+        "M",
+        "L"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-11-30",
+          "p": 4599
+        }
+      ],
+      "lastSeen": "2026-11-30",
+      "parser": 5,
+      "score": 39,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "99 € au-dessus de ton maximum, accepté pour du neuf",
+          "points": 8.9,
+          "max": 25
+        },
+        {
+          "label": "Remise",
+          "detail": "Prix catalogue, sans remise affichée",
+          "points": 3,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Autre groupe",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Neuf, garantie constructeur, modèle 2025",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 8,
+          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
+          "max": 8
+        }
+      ],
+      "rejection": "Groupe non retenu (Autre groupe)"
+    },
+    {
       "id": "bc-42001",
       "source": "buycycle",
       "url": "https://buycycle.com/fr-fr/product/supersix-sram-red-etap-axs-42001",
@@ -257279,7 +257060,7 @@
       "description": "",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -257305,7 +257086,7 @@
           "p": 4699
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 36,
       "zone": null,
@@ -257610,7 +257391,7 @@
       "description": "SRAM Rival AXS Groupset, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -257635,7 +257416,7 @@
           "p": 4299
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -258284,7 +258065,7 @@
           "p": 5700
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -258395,7 +258176,7 @@
           "p": 5996
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -258510,7 +258291,7 @@
           "p": 6000
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -258620,7 +258401,7 @@
           "p": 7499
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "parser": 5,
       "score": 35,
       "zone": null,
