@@ -1,5 +1,29 @@
 # Journal de la veille quotidienne
 
+## Mardi 1 décembre 2026
+
+- Canyon (neuf, lecture directe) : 18 vélos retenus pour analyse, dont 6 avec un prix barré. 112 vélos sur 3 pages de liste, 36 hors sujet (gravel, cadre seul, neuf non aéro…), 57 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 28 vélos retenus pour analyse, dont 8 avec un prix barré. 34 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 11 en promotion.
+- Rose (neuf, lecture directe) : 1 vélo retenu pour analyse. 12 vélos en promotion, 2 de route, 1 dans le budget, 1 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 12 vélos retenus pour analyse, dont 12 avec un prix barré. 351 vélos de route sur 6 pages, 237 en Shimano Di2 ou Ultegra, 84 dans le budget, 20 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 19 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+4 nouvelles annonces analysées : 2 pertinentes, 2 écartées.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **71** | [Ridley Falcn Shimano 105 Di2 12v Forza Skiron carbone CR38 FAL26D2s Dark Indigo Silver](https://www.materiel-velo.com/1891372-velo-route-ridley-falcn-shimano-105-di2-12v-forza-skiron-cr38-fal26d2s-dark-indigo-silver.html) | 3 490 € | M | 105 Di2 | Hors zone | Livraison Materiel-velo.com | Materiel-velo.com |
+| **67** | [Ridley Falcn Shimano 105 Di2 12v Shimano RX180 FAL26D2s Dark Indigo Silver 2026](https://www.materiel-velo.com/1891576-velo-route-ridley-falcn-shimano-105-di2-12v-fal26d2s-dark-indigo-silver-2026.html) | 2 959 € | M | 105 Di2 | Hors zone | Livraison Materiel-velo.com | Materiel-velo.com |
+
+Écartées :
+
+- [Vélo de Route Megamo Raise 05 CW Shimano Ultegra Di2 12V 700 mm Beige 2026](https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3141401-velo_de_route_megamo_raise_05_cw_shimano_ultegra_di2_12v_700_mm_beige_2026), 3 800 € : Vélo neuf au cadre non aéro (tu exiges un cadre aéro pour le neuf)
+- [Trek Madone SL 7 8e Gen Ultegra Di2 12v Aeolus Pro 51 Gloss Crystal White/Matte Deep Smoke 2026](https://www.materiel-velo.com/1888252-velo-route-trek-madone-sl-7-8e-gen-ultegra-di2-12v-aeolus-pro-51-gloss-crystal-whitematte-deep-smoke-2026.html), 4 699 € : Taille L incompatible
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Lundi 30 novembre 2026
 
 - Canyon (neuf, lecture directe) : 16 vélos retenus pour analyse, dont 5 avec un prix barré. 112 vélos sur 3 pages de liste, 35 hors sujet (gravel, cadre seul, neuf non aéro…), 60 hors budget, 2 fiches ouvertes pour le stock par taille.
