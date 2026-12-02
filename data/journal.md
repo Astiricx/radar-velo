@@ -1,5 +1,48 @@
 # Journal de la veille quotidienne
 
+## Mercredi 2 décembre 2026
+
+- Canyon (neuf, lecture directe) : 32 vélos retenus pour analyse, dont 6 avec un prix barré. 150 vélos sur 3 pages de liste, 43 hors sujet (gravel, cadre seul, neuf non aéro…), 74 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 28 vélos retenus pour analyse, dont 9 avec un prix barré. 33 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 11 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 10 vélos en promotion, 1 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 7 vélos retenus pour analyse, dont 6 avec un prix barré. 357 vélos de route sur 6 pages, 236 en Shimano Di2 ou Ultegra, 81 dans le budget, 20 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+19 nouvelles annonces analysées : 1 pertinente, 18 écartées.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **55** | [Canyon Endurace CF SLX 8 Di2](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50039110.html) | 3 849 € | M | Ultegra Di2 | Hors zone | Livraison Canyon | Canyon |
+
+À vérifier avant de contacter le vendeur :
+
+- Canyon Endurace CF SLX 8 Di2 : type de freins non précisé ; année non précisée
+
+Écartées :
+
+- [Canyon Endurace CF 7 AXS](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7-axs/3708.html), 2 199 € : Taille XS incompatible
+- [Canyon Endurace CF 7](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7/50053731.html), 2 199 € : Taille XS incompatible
+- [Canyon Endurace CF SLX 8 Di2](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50039104.html), 3 849 € : Taille XL incompatible
+- [Canyon Aeroad CF SLX 8 Di2 Cosmic](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-slx-8-di2-cosmic/50042375.html), 4 349 € : Taille S incompatible
+- [Canyon Endurace CF SLX 8 AXS AR60](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-axs-ar60/50044722.html), 4 849 € : Au-dessus du budget maximum (4 849 € pour 4 500 €)
+- [Canyon Endurace CF 7 Di2 LTD](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7-di2-ltd/50051233.html), 2 699 € : Taille 2XL incompatible
+- [Canyon Aeroad CF SL 8](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-8/50038077.html), 3 699 € : Taille XS incompatible
+- [Canyon Endurace CF SLX 8 Di2](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50044501.html), 3 849 € : Taille 2XS incompatible
+- [Canyon Aeroad CF SL AXS Special Edition 2](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-axs-special-edition-2/50056859.html), 2 699 € : Groupe non retenu (SRAM AXS)
+- [Canyon Ultimate CF SLX 8 Di2](https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-slx-8-di2/50041767.html), 4 849 € : Au-dessus du budget maximum (4 849 € pour 4 500 €)
+- [Canyon Ultimate CF SLX 8 AXS](https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-slx-8-axs/50044412.html), 4 849 € : Au-dessus du budget maximum (4 849 € pour 4 500 €)
+- [Canyon Endurace CF SLX 7 Di2](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-7-di2/50053550.html), 3 899 € : Taille XS incompatible
+- [Canyon Endurace CF SLX 8 AXS AR60](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-axs-ar60/50044388.html), 4 849 € : Au-dessus du budget maximum (4 849 € pour 4 500 €)
+- [Canyon Endurace CF SLX 8 Di2](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50039667.html), 3 849 € : Taille S incompatible
+- [Canyon Aeroad CF SL AXS Special Edition 3](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-axs-special-edition-3/50056793.html), 2 699 € : Taille 2XL incompatible
+- [Canyon Endurace CF 6](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-6/50054379.html), 1 599 € : Taille L incompatible
+- [Canyon Endurace CF 6](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-6/50054316.html), 1 649 € : Groupe non retenu (Autre groupe)
+- [Vélo de Route Megamo Raise 05 CW Shimano Ultegra Di2 12V 700 mm Marron 2026](https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3141978-velo_de_route_megamo_raise_05_cw_shimano_ultegra_di2_12v_700_mm_marron_2026), 3 500 € : Taille XS, S incompatible
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Mardi 1 décembre 2026
 
 - Canyon (neuf, lecture directe) : 18 vélos retenus pour analyse, dont 6 avec un prix barré. 112 vélos sur 3 pages de liste, 36 hors sujet (gravel, cadre seul, neuf non aéro…), 57 hors budget, 2 fiches ouvertes pour le stock par taille.

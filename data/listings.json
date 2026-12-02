@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "criteria": {
     "budgetMax": 4500,
     "sizes": [
@@ -13,8 +13,8 @@
       "Saint-Nazaire et Loire-Atlantique (120 km autour de Saint-Nazaire)"
     ]
   },
-  "count": 2398,
-  "retained": 613,
+  "count": 2417,
+  "retained": 614,
   "listings": [
     {
       "id": "bc-78489",
@@ -823,7 +823,7 @@
           "p": 3299
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 81,
       "zone": null,
@@ -4169,7 +4169,7 @@
           "p": 3490
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 71,
       "zone": null,
@@ -9028,8 +9028,8 @@
       "market": "neuf",
       "originalPrice": 3499,
       "sizesInStock": [
-        "S",
-        "M"
+        "M",
+        "S"
       ],
       "priceHistory": [
         {
@@ -9037,7 +9037,7 @@
           "p": 2959
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 67,
       "zone": null,
@@ -12704,7 +12704,7 @@
           "p": 2700
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 65,
       "zone": null,
@@ -15945,7 +15945,7 @@
           "p": 3500
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 64,
       "zone": null,
@@ -27571,7 +27571,7 @@
           "p": 4299
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 61,
       "zone": null,
@@ -34974,12 +34974,12 @@
       "market": "neuf",
       "originalPrice": 6499,
       "sizesInStock": [
-        "54",
-        "56",
         "58",
         "61",
         "47",
-        "51"
+        "51",
+        "54",
+        "56"
       ],
       "priceHistory": [
         {
@@ -34987,7 +34987,7 @@
           "p": 4899
         }
       ],
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -49397,6 +49397,117 @@
           "label": "Garantie et tranquillité",
           "points": 1,
           "detail": "Particulier : pas de garantie, historique à vérifier",
+          "max": 8
+        }
+      ],
+      "rejection": null
+    },
+    {
+      "id": "cy-50039110",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50039110.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1733935404/CA127199-E0B8-45DD-9D17791BBDDC5B71",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF SLX 8 Di2",
+      "brand": "Canyon",
+      "model": "Endurace CF SLX 8 Di2",
+      "year": 0,
+      "type": "route",
+      "size": "M",
+      "price": 3849,
+      "newPrice": 5199,
+      "description": "Shimano Ultegra Di2, DT Swiss ERC 1400 Dicut",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "M"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 3849
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 55,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Entre l'idéal et le maximum de 4 500 €",
+          "points": 19.8,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "26 % sous le prix neuf (5 199 €)",
+          "points": 5.8,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra Di2",
+          "points": 13,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
           "max": 8
         }
       ],
@@ -78089,7 +78200,7 @@
           "p": 3499
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 67,
       "zone": null,
@@ -80024,7 +80135,7 @@
           "p": 3500
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 66,
       "zone": null,
@@ -88636,7 +88747,7 @@
           "p": 3400
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 63,
       "zone": null,
@@ -88704,6 +88815,117 @@
         }
       ],
       "rejection": "Vélo neuf au cadre non aéro (tu exiges un cadre aéro pour le neuf)"
+    },
+    {
+      "id": "at-3141978",
+      "source": "alltricks",
+      "url": "https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3141978-velo_de_route_megamo_raise_05_cw_shimano_ultegra_di2_12v_700_mm_marron_2026",
+      "image": "https://product-cdn.alltricks.com/merch/344/963344/2963344/6508046.jpg",
+      "imageKind": "annonce",
+      "title": "Vélo de Route Megamo Raise 05 CW Shimano Ultegra Di2 12V 700 mm Marron 2026",
+      "brand": "Vélo de route",
+      "model": "Megamo Raise 05 CW Shimano Ultegra Di2 12V 700 mm Marron",
+      "year": 2026,
+      "type": "route",
+      "size": "XS, S",
+      "price": 3500,
+      "description": "Vélo neuf vendu par Alltricks (Black Week). Tailles proposées : XS (155-165 cm), S (165-172 cm).",
+      "city": "Livraison Alltricks",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "neuf",
+      "batch": 0,
+      "toVerify": [
+        "Matériau du cadre non précisé"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "neuf",
+      "originalPrice": 3800,
+      "sizesInStock": [
+        "XS",
+        "S"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 3500
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 63,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Remise",
+          "detail": "8 % de remise (prix barré 3 800 €)",
+          "points": 2.7,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra Di2",
+          "points": 13,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Neuf, garantie constructeur, modèle 2026",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 8,
+          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille XS, S incompatible"
     },
     {
       "id": "bc-74776",
@@ -104542,7 +104764,7 @@
           "p": 3700
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 60,
       "zone": null,
@@ -105146,6 +105368,117 @@
         }
       ],
       "rejection": "Taille 53 incompatible"
+    },
+    {
+      "id": "cy-50042375",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-slx-8-di2-cosmic/50042375.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1729588686/4678E5AF-0E2E-4D64-8B1B7C092EB76564",
+      "imageKind": "annonce",
+      "title": "Canyon Aeroad CF SLX 8 Di2 Cosmic",
+      "brand": "Canyon",
+      "model": "Aeroad CF SLX 8 Di2 Cosmic",
+      "year": 0,
+      "type": "route",
+      "size": "S",
+      "price": 4349,
+      "newPrice": 5499,
+      "description": "Shimano Ultegra Di2, WH MAV COSMIC SL65 28 CL 12x100 NEW",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra-di2",
+      "aero": true,
+      "powerMeter": false,
+      "wheelDepth": 65,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "S"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 4349
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 60,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Entre l'idéal et le maximum de 4 500 €",
+          "points": 12.3,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "21 % sous le prix neuf (5 499 €)",
+          "points": 4.7,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra Di2",
+          "points": 13,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre et cintre profilés",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Carbone, jantes de 65 mm",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille S incompatible"
     },
     {
       "id": "bc-10480",
@@ -109265,7 +109598,7 @@
           "p": 2799
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -110343,7 +110676,7 @@
           "p": 3000
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -110889,7 +111222,7 @@
           "p": 3200
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -112525,7 +112858,7 @@
           "p": 3800
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -113494,7 +113827,7 @@
           "p": 4799
         }
       ],
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -120502,7 +120835,7 @@
           "p": 3800
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 58,
       "zone": null,
@@ -122617,6 +122950,116 @@
         }
       ],
       "rejection": "Taille 54 incompatible"
+    },
+    {
+      "id": "cy-3708",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7-axs/3708.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1733934798/1254C816-3343-4F48-902288D0C98C843B",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF 7 AXS",
+      "brand": "Canyon",
+      "model": "Endurace CF 7 AXS",
+      "year": 0,
+      "type": "route",
+      "size": "XS",
+      "price": 2199,
+      "description": "SRAM Rival eTap AXS RD 12s, DT Swiss Endurance LN",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "sram-axs",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "neuf",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "neuf",
+      "originalPrice": 2699,
+      "sizesInStock": [
+        "XS"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 2199
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 57,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Remise",
+          "detail": "19 % de remise (prix barré 2 699 €)",
+          "points": 6.3,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "SRAM AXS",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Neuf, garantie constructeur",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 8,
+          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille XS incompatible"
     },
     {
       "id": "bc-27271",
@@ -136028,7 +136471,7 @@
           "p": 3999
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 56,
       "zone": null,
@@ -142251,7 +142694,7 @@
       "description": "Shimano Ultegra Di2, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -142276,7 +142719,7 @@
           "p": 3599
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 55,
       "zone": null,
@@ -142580,7 +143023,7 @@
       "type": "route",
       "size": "M/L",
       "price": 3600,
-      "description": "Vélo neuf vendu par Alltricks (Black Week). Tailles proposées : S (158-162 cm), M (162-173 cm), M/L (173-179 cm), L (179-188 cm).\n\nAutres coloris au même prix chez Alltricks.",
+      "description": "Vélo neuf vendu par Alltricks (Black Week). Tailles proposées : S (158-162 cm), M (162-173 cm), M/L (173-179 cm), L (179-188 cm).",
       "city": "Livraison Alltricks",
       "shipping": true,
       "publishedAt": "2026-11-23T08:00:00.000Z",
@@ -142612,7 +143055,7 @@
           "p": 3600
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 55,
       "zone": null,
@@ -142680,6 +143123,339 @@
         }
       ],
       "rejection": "Groupe non retenu (SRAM AXS)"
+    },
+    {
+      "id": "cy-50039104",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50039104.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1733938456/1C9E0DB6-37C6-404D-81966C19C5373FD5",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF SLX 8 Di2",
+      "brand": "Canyon",
+      "model": "Endurace CF SLX 8 Di2",
+      "year": 0,
+      "type": "route",
+      "size": "XL",
+      "price": 3849,
+      "newPrice": 5199,
+      "description": "Shimano Ultegra Di2, DT Swiss ERC 1400 Dicut",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "XL"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 3849
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 55,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Entre l'idéal et le maximum de 4 500 €",
+          "points": 19.8,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "26 % sous le prix neuf (5 199 €)",
+          "points": 5.8,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra Di2",
+          "points": 13,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille XL incompatible"
+    },
+    {
+      "id": "cy-50044501",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50044501.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1733932803/2E0BB29C-0CCB-48D8-A75627B6C6677604",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF SLX 8 Di2",
+      "brand": "Canyon",
+      "model": "Endurace CF SLX 8 Di2",
+      "year": 0,
+      "type": "route",
+      "size": "2XS",
+      "price": 3849,
+      "newPrice": 5199,
+      "description": "Shimano Ultegra Di2, DT Swiss ERC 1400 Dicut",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "2XS"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 3849
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 55,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Entre l'idéal et le maximum de 4 500 €",
+          "points": 19.8,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "26 % sous le prix neuf (5 199 €)",
+          "points": 5.8,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra Di2",
+          "points": 13,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille 2XS incompatible"
+    },
+    {
+      "id": "cy-50039667",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-di2/50039667.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1733933185/A036A861-4BC4-4E39-A48872F671C9D099",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF SLX 8 Di2",
+      "brand": "Canyon",
+      "model": "Endurace CF SLX 8 Di2",
+      "year": 0,
+      "type": "route",
+      "size": "S",
+      "price": 3849,
+      "newPrice": 5199,
+      "description": "Shimano Ultegra Di2, DT Swiss ERC 1400 Dicut",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "S"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 3849
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 55,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Entre l'idéal et le maximum de 4 500 €",
+          "points": 19.8,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "26 % sous le prix neuf (5 199 €)",
+          "points": 5.8,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra Di2",
+          "points": 13,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille S incompatible"
     },
     {
       "id": "bc-60886",
@@ -148306,7 +149082,7 @@
           "p": 2100
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -148740,7 +149516,7 @@
           "p": 2200
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -149610,7 +150386,7 @@
           "p": 2400
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -150472,7 +151248,7 @@
           "p": 2599
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -150865,6 +151641,117 @@
         }
       ],
       "rejection": "Taille L incompatible"
+    },
+    {
+      "id": "cy-50051233",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7-di2-ltd/50051233.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1751351687/2026_FULL_endurace_cf-7-di2-ltd_4376_R076_P10_mk52sr",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF 7 Di2 LTD",
+      "brand": "Canyon",
+      "model": "Endurace CF 7 Di2 LTD",
+      "year": 0,
+      "type": "route",
+      "size": "2XL",
+      "price": 2699,
+      "newPrice": 3199,
+      "description": "Shimano 105 Di2, DT Swiss ERC 1600 Dicut",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "105-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "2XL"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 2699
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 54,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "16 % sous le prix neuf (3 199 €)",
+          "points": 3.6,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "105 Di2",
+          "points": 9,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille 2XL incompatible"
     },
     {
       "id": "bc-21137",
@@ -151637,7 +152524,7 @@
       "description": "Shimano 105 Di2, DT Swiss P1800",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -151666,7 +152553,7 @@
           "p": 2999
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -154020,7 +154907,7 @@
       "description": "Shimano Ultegra Di2, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -154045,7 +154932,7 @@
           "p": 3699
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -163249,6 +164136,228 @@
       "rejection": "Taille XL incompatible"
     },
     {
+      "id": "cy-50056859",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-axs-special-edition-2/50056859.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1793203432/2027_FULL_aeroad_cf-sl-axs-se-2_4792_R082_P06_rljgk7",
+      "imageKind": "annonce",
+      "title": "Canyon Aeroad CF SL AXS Special Edition 2",
+      "brand": "Canyon",
+      "model": "Aeroad CF SL AXS Special Edition 2",
+      "year": 0,
+      "type": "route",
+      "size": "M",
+      "price": 2699,
+      "newPrice": 2999,
+      "description": "SRAM Rival AXS Groupset, DT Swiss ARC 1600",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "sram-axs",
+      "aero": true,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "M"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 2699
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 53,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "10 % sous le prix neuf (2 999 €)",
+          "points": 2.2,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "SRAM AXS",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre et cintre profilés",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Groupe non retenu (SRAM AXS)"
+    },
+    {
+      "id": "cy-50056793",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-axs-special-edition-3/50056793.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1794421965/2027_FULL_aeroad_cf-sl-axs-se-3_4798_R082_P03_jootnb",
+      "imageKind": "annonce",
+      "title": "Canyon Aeroad CF SL AXS Special Edition 3",
+      "brand": "Canyon",
+      "model": "Aeroad CF SL AXS Special Edition 3",
+      "year": 0,
+      "type": "route",
+      "size": "2XL",
+      "price": 2699,
+      "newPrice": 2999,
+      "description": "SRAM Rival AXS Groupset, DT Swiss ARC 1600",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "sram-axs",
+      "aero": true,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "2XL"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 2699
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 53,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "10 % sous le prix neuf (2 999 €)",
+          "points": 2.2,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "SRAM AXS",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre et cintre profilés",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille 2XL incompatible"
+    },
+    {
       "id": "lbc-3279149406",
       "source": "leboncoin",
       "url": "https://www.leboncoin.fr/ad/velos/3279149406",
@@ -165840,6 +166949,117 @@
         }
       ],
       "rejection": "Groupe non retenu (SRAM AXS)"
+    },
+    {
+      "id": "cy-50038077",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-8/50038077.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1733944084/B3CBB35F-9FAC-41DE-9E8F812994859515",
+      "imageKind": "annonce",
+      "title": "Canyon Aeroad CF SL 8",
+      "brand": "Canyon",
+      "model": "Aeroad CF SL 8",
+      "year": 0,
+      "type": "route",
+      "size": "XS",
+      "price": 3699,
+      "newPrice": 3999,
+      "description": "Shimano Ultegra R8000 SS, DT Swiss ARC 1600",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra",
+      "aero": true,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "XS"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 3699
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 53,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Entre l'idéal et le maximum de 4 500 €",
+          "points": 22,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "8 % sous le prix neuf (3 999 €)",
+          "points": 1.8,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra mécanique",
+          "points": 6,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre et cintre profilés",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille XS incompatible"
     },
     {
       "id": "lbc-3316082905",
@@ -205441,9 +206661,9 @@
       "id": "at-3215125",
       "source": "alltricks",
       "url": "https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3215125-velo_de_route_sava_vegir_1_0",
-      "image": "https://product-cdn.alltricks.com/merch/548/27548/3027548/7111477.jpg",
+      "image": "https://product-cdn.alltricks.com/merch/548/27548/3027548/7137551.jpg",
       "imageKind": "annonce",
-      "title": "Velo de route Sava Vegir 1.0",
+      "title": "Vélo de route Sava Vegir 1.0",
       "brand": "Vélo de route",
       "model": "Sava Vegir 1.0",
       "year": 0,
@@ -205478,7 +206698,7 @@
           "p": 3899
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 48,
       "zone": null,
@@ -208140,6 +209360,117 @@
         }
       ],
       "rejection": "Taille 53 incompatible"
+    },
+    {
+      "id": "cy-50054379",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-6/50054379.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1784107400/2027_FULL_endurace_cf-6_4426_R129_P01_o09gk4",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF 6",
+      "brand": "Canyon",
+      "model": "Endurace CF 6",
+      "year": 0,
+      "type": "route",
+      "size": "L",
+      "price": 1599,
+      "newPrice": 1699,
+      "description": "Shimano CUES RD6040, DT Swiss Endurance LN",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "autre",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "L"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 1599
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 47,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "6 % sous le prix neuf (1 699 €)",
+          "points": 1.3,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Autre groupe",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille L incompatible"
     },
     {
       "id": "lbc-3316753063",
@@ -212157,7 +213488,7 @@
       "description": "SRAM Rival AXS Groupset, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -212182,7 +213513,7 @@
           "p": 3299
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 47,
       "zone": null,
@@ -215204,7 +216535,7 @@
       "description": "Shimano CUES RD6040, DT Swiss Endurance LN",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -215229,7 +216560,118 @@
           "p": 1649
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 46,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "3 % sous le prix neuf (1 699 €)",
+          "points": 0.7,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Autre groupe",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Groupe non retenu (Autre groupe)"
+    },
+    {
+      "id": "cy-50054316",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-6/50054316.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1784107399/2027_FULL_endurace_cf-6_4426_R129_P02_i6winh",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF 6",
+      "brand": "Canyon",
+      "model": "Endurace CF 6",
+      "year": 0,
+      "type": "route",
+      "size": "M",
+      "price": 1649,
+      "newPrice": 1699,
+      "description": "Shimano CUES RD6040, DT Swiss Endurance LN",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "autre",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "M"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 1649
+        }
+      ],
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 46,
       "zone": null,
@@ -217397,6 +218839,116 @@
         }
       ],
       "rejection": "Groupe non retenu (SRAM AXS)"
+    },
+    {
+      "id": "cy-50053731",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7/50053731.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1777292205/2027_FULL_endurace_cf-7_4427_R129_P01_v0crsf",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF 7",
+      "brand": "Canyon",
+      "model": "Endurace CF 7",
+      "year": 0,
+      "type": "route",
+      "size": "XS",
+      "price": 2199,
+      "newPrice": 2299,
+      "description": "Shimano 105 RD-R7100 12s, DT Swiss Cross LN",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "105",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "XS"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 2199
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 46,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Sous ton budget idéal de 3 500 €",
+          "points": 25,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "4 % sous le prix neuf (2 299 €)",
+          "points": 0.9,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "105 mécanique",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille XS incompatible"
     },
     {
       "id": "lbc-3293531685",
@@ -220176,7 +221728,7 @@
       "description": "SRAM Rival AXS Groupset, NEWMEN Wheel Advanced G.34",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -220201,7 +221753,7 @@
           "p": 2849
         }
       ],
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 46,
       "zone": null,
@@ -221627,6 +223179,117 @@
         }
       ],
       "lastSeen": "2026-11-27",
+      "parser": 5,
+      "score": 46,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "Entre l'idéal et le maximum de 4 500 €",
+          "points": 19,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "3 % sous le prix neuf (3 999 €)",
+          "points": 0.7,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "105 Di2",
+          "points": 9,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Taille XS incompatible"
+    },
+    {
+      "id": "cy-50053550",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-7-di2/50053550.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1792653050/2027_FULL_endurace_cf-slx-7-di2_4430_R130_P01_fekmzj",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF SLX 7 Di2",
+      "brand": "Canyon",
+      "model": "Endurace CF SLX 7 Di2",
+      "year": 0,
+      "type": "route",
+      "size": "XS",
+      "price": 3899,
+      "newPrice": 3999,
+      "description": "Shimano 105 Di2, DT Swiss ERC 1600 Dicut",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "105-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "XS"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 3899
+        }
+      ],
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 46,
       "zone": null,
@@ -229800,7 +231463,7 @@
           "p": 4699
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 45,
       "zone": null,
@@ -237488,7 +239151,7 @@
           "p": 5200
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -237603,7 +239266,7 @@
           "p": 5700
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -237713,7 +239376,7 @@
           "p": 6799
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -243726,7 +245389,7 @@
       "description": "",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -243751,7 +245414,7 @@
           "p": 4399
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 42,
       "zone": null,
@@ -248598,7 +250261,7 @@
           "p": 4500
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 40,
       "zone": null,
@@ -248816,6 +250479,117 @@
         }
       ],
       "lastSeen": "2026-11-25",
+      "parser": 5,
+      "score": 40,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "349 € au-dessus de ton maximum, accepté pour du neuf",
+          "points": 5,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "19 % sous le prix neuf (5 999 €)",
+          "points": 4.2,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "Ultegra Di2",
+          "points": 13,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Aluminium",
+          "points": 0,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Au-dessus du budget maximum (4 849 € pour 4 500 €)"
+    },
+    {
+      "id": "cy-50041767",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-slx-8-di2/50041767.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1740751064/18E713D0-D203-466D-BBC6D267CD4B591E",
+      "imageKind": "annonce",
+      "title": "Canyon Ultimate CF SLX 8 Di2",
+      "brand": "Canyon",
+      "model": "Ultimate CF SLX 8 Di2",
+      "year": 0,
+      "type": "route",
+      "size": "S",
+      "price": 4849,
+      "newPrice": 5999,
+      "description": "Shimano Ultegra Di2, DT Swiss ARC 1400 Dicut",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "ultegra-di2",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 0,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "S"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 4849
+        }
+      ],
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 40,
       "zone": null,
@@ -252916,7 +254690,7 @@
           "p": 4599
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 39,
       "zone": null,
@@ -254967,6 +256741,117 @@
       "rejection": "Au-dessus du budget maximum (4 509 € pour 4 500 €)"
     },
     {
+      "id": "cy-50044412",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-slx-8-axs/50044412.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1740750947/540D9EBF-E74E-462E-99FF458E09982FC4",
+      "imageKind": "annonce",
+      "title": "Canyon Ultimate CF SLX 8 AXS",
+      "brand": "Canyon",
+      "model": "Ultimate CF SLX 8 AXS",
+      "year": 0,
+      "type": "route",
+      "size": "M",
+      "price": 4849,
+      "newPrice": 6999,
+      "description": "SRAM Force AXS RD 12s, Zipp 303 Firecrest Hookless",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "sram-axs",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 42,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "M"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 4849
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 38,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "349 € au-dessus de ton maximum, accepté pour du neuf",
+          "points": 5,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "31 % sous le prix neuf (6 999 €)",
+          "points": 6.9,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "SRAM AXS",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Carbone, jantes de 42 mm",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Au-dessus du budget maximum (4 849 € pour 4 500 €)"
+    },
+    {
       "id": "lbc-3314985381",
       "source": "leboncoin",
       "url": "https://www.leboncoin.fr/ad/velos/3314985381",
@@ -255733,6 +257618,228 @@
         }
       ],
       "rejection": "Au-dessus du budget maximum (4 613 € pour 4 500 €)"
+    },
+    {
+      "id": "cy-50044722",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-axs-ar60/50044722.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1730995543/2024_FULL_endurace_cf-slx-8-axs-ar60_4330_R077_P09_db5e1m",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF SLX 8 AXS AR60",
+      "brand": "Canyon",
+      "model": "Endurace CF SLX 8 AXS AR60",
+      "year": 0,
+      "type": "route",
+      "size": "S",
+      "price": 4849,
+      "newPrice": 5499,
+      "description": "SRAM Force AXS RD 12s, Reynolds AR60",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "sram-axs",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 60,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "S"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 4849
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 37,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "349 € au-dessus de ton maximum, accepté pour du neuf",
+          "points": 5,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "12 % sous le prix neuf (5 499 €)",
+          "points": 2.7,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "SRAM AXS",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Carbone, jantes de 60 mm",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Au-dessus du budget maximum (4 849 € pour 4 500 €)"
+    },
+    {
+      "id": "cy-50044388",
+      "source": "canyon",
+      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-8-axs-ar60/50044388.html",
+      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1730995543/2024_FULL_endurace_cf-slx-8-axs-ar60_4330_R077_P09_db5e1m",
+      "imageKind": "annonce",
+      "title": "Canyon Endurace CF SLX 8 AXS AR60",
+      "brand": "Canyon",
+      "model": "Endurace CF SLX 8 AXS AR60",
+      "year": 0,
+      "type": "route",
+      "size": "L",
+      "price": 4849,
+      "newPrice": 5499,
+      "description": "SRAM Force AXS RD 12s, Reynolds AR60",
+      "city": "Livraison Canyon",
+      "shipping": true,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "frame": "carbone",
+      "brakes": "disque",
+      "groupset": "sram-axs",
+      "aero": false,
+      "powerMeter": false,
+      "wheelDepth": 60,
+      "extensions": "inconnu",
+      "condition": "tres-bon",
+      "batch": 0,
+      "toVerify": [
+        "Type de freins non précisé",
+        "Année non précisée"
+      ],
+      "firstSeen": "2026-12-02",
+      "market": "occasion",
+      "sizesInStock": [
+        "L"
+      ],
+      "priceHistory": [
+        {
+          "d": "2026-12-02",
+          "p": 4849
+        }
+      ],
+      "lastSeen": "2026-12-02",
+      "parser": 5,
+      "score": 37,
+      "zone": null,
+      "distanceKm": null,
+      "scoreDetail": [
+        {
+          "label": "Prix",
+          "detail": "349 € au-dessus de ton maximum, accepté pour du neuf",
+          "points": 5,
+          "max": 25
+        },
+        {
+          "label": "Décote",
+          "detail": "12 % sous le prix neuf (5 499 €)",
+          "points": 2.7,
+          "max": 10
+        },
+        {
+          "label": "Transmission",
+          "detail": "SRAM AXS",
+          "points": 3,
+          "max": 15
+        },
+        {
+          "label": "Cadre aéro",
+          "detail": "Cadre polyvalent",
+          "points": 2,
+          "max": 8
+        },
+        {
+          "label": "Capteur de puissance",
+          "detail": "Absent",
+          "points": 0,
+          "max": 10
+        },
+        {
+          "label": "Roues",
+          "detail": "Carbone, jantes de 60 mm",
+          "points": 8,
+          "max": 8
+        },
+        {
+          "label": "Prolongateurs",
+          "detail": "Prolongateurs : à vérifier",
+          "points": 2,
+          "max": 6
+        },
+        {
+          "label": "Distance",
+          "detail": "Expédié par le vendeur",
+          "points": 7,
+          "max": 10
+        },
+        {
+          "label": "État et âge",
+          "detail": "Très bon état, année non précisée",
+          "points": 5,
+          "max": 8
+        },
+        {
+          "label": "Garantie et tranquillité",
+          "points": 5,
+          "detail": "Reconditionné et garanti par un professionnel",
+          "max": 8
+        }
+      ],
+      "rejection": "Au-dessus du budget maximum (4 849 € pour 4 500 €)"
     },
     {
       "id": "lbc-3314928710",
@@ -256846,7 +258953,7 @@
       "description": "",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -256872,7 +258979,7 @@
           "p": 4699
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 36,
       "zone": null,
@@ -257851,7 +259958,7 @@
           "p": 5700
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -257962,7 +260069,7 @@
           "p": 5996
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -258077,7 +260184,7 @@
           "p": 6000
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -258187,7 +260294,7 @@
           "p": 7499
         }
       ],
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "parser": 5,
       "score": 35,
       "zone": null,
