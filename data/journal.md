@@ -1,5 +1,23 @@
 # Journal de la veille quotidienne
 
+## Jeudi 3 décembre 2026
+
+- Canyon (neuf, lecture directe) : 19 vélos retenus pour analyse, dont 6 avec un prix barré. 113 vélos sur 3 pages de liste, 34 hors sujet (gravel, cadre seul, neuf non aéro…), 59 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 28 vélos retenus pour analyse, dont 9 avec un prix barré. 33 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 11 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 5 vélos retenus pour analyse, dont 5 avec un prix barré. 360 vélos de route sur 6 pages, 238 en Shimano Di2 ou Ultegra, 81 dans le budget, 19 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+1 nouvelle annonce analysée : 0 pertinente, 1 écartée.
+
+Écartées :
+
+- [Canyon Ultimate CF 7 Di2 AERO](https://www.canyon.com/fr-fr/velos-de-route/velos-de-course/ultimate/cf-sl/ultimate-cf-7-di2-aero/4248.html), 3 899 € : Taille 2XS incompatible
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Mercredi 2 décembre 2026
 
 - Canyon (neuf, lecture directe) : 32 vélos retenus pour analyse, dont 6 avec un prix barré. 150 vélos sur 3 pages de liste, 43 hors sujet (gravel, cadre seul, neuf non aéro…), 74 hors budget, 2 fiches ouvertes pour le stock par taille.
