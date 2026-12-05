@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "criteria": {
     "budgetMax": 4500,
     "sizes": [
@@ -13,8 +13,8 @@
       "Saint-Nazaire et Loire-Atlantique (120 km autour de Saint-Nazaire)"
     ]
   },
-  "count": 2422,
-  "retained": 611,
+  "count": 2419,
+  "retained": 609,
   "listings": [
     {
       "id": "bc-78489",
@@ -823,7 +823,7 @@
           "p": 3299
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 81,
       "zone": null,
@@ -4123,116 +4123,6 @@
           "label": "Garantie et tranquillité",
           "points": 3,
           "detail": "Particulier, avec la protection acheteur de buycycle",
-          "max": 8
-        }
-      ],
-      "rejection": null
-    },
-    {
-      "id": "mv-1891372",
-      "source": "materiel-velo",
-      "url": "https://www.materiel-velo.com/1891372-velo-route-ridley-falcn-shimano-105-di2-12v-forza-skiron-cr38-fal26d2s-dark-indigo-silver.html",
-      "image": "https://www.materiel-velo.com/133804-large_default/velo-route-ridley-falcn-shimano-105-di2-12v-forza-skiron-cr38-fal26d2s-dark-indigo-silver.jpg",
-      "fallbackImage": "https://images.weserv.nl/?url=www.materiel-velo.com%2F133804-large_default%2Fvelo-route-ridley-falcn-shimano-105-di2-12v-forza-skiron-cr38-fal26d2s-dark-indigo-silver.jpg&w=800",
-      "imageKind": "annonce",
-      "title": "Ridley Falcn Shimano 105 Di2 12v Forza Skiron carbone CR38 FAL26D2s Dark Indigo Silver",
-      "brand": "Ridley",
-      "model": "Falcn Shimano 105 Di2 12v Forza Skiron carbone CR38 FAL26D2s",
-      "year": 0,
-      "type": "route",
-      "size": "M",
-      "price": 3490,
-      "description": "Le Ridley Falcn FAL26D2s Dark Indigo Silver allie légèreté, performance et contrôle avec un cadre carbone de 990 g, groupe Shimano 105 Di2 et pneus jusqu’à 34 mm. Roues Forza Skiron CR38.",
-      "city": "Livraison Materiel-velo.com",
-      "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "frame": "carbone",
-      "brakes": "disque",
-      "groupset": "105-di2",
-      "aero": true,
-      "powerMeter": false,
-      "wheelDepth": 38,
-      "extensions": "inconnu",
-      "condition": "neuf",
-      "batch": 0,
-      "firstSeen": "2026-12-01",
-      "market": "neuf",
-      "originalPrice": 4099,
-      "sizesInStock": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "priceHistory": [
-        {
-          "d": "2026-12-01",
-          "p": 3490
-        }
-      ],
-      "lastSeen": "2026-12-02",
-      "parser": 5,
-      "score": 71,
-      "zone": null,
-      "distanceKm": null,
-      "scoreDetail": [
-        {
-          "label": "Prix",
-          "detail": "Sous ton budget idéal de 3 500 €",
-          "points": 25,
-          "max": 25
-        },
-        {
-          "label": "Remise",
-          "detail": "15 % de remise (prix barré 4 099 €)",
-          "points": 5,
-          "max": 10
-        },
-        {
-          "label": "Transmission",
-          "detail": "105 Di2",
-          "points": 9,
-          "max": 15
-        },
-        {
-          "label": "Cadre aéro",
-          "detail": "Cadre et cintre profilés",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Capteur de puissance",
-          "detail": "Absent",
-          "points": 0,
-          "max": 10
-        },
-        {
-          "label": "Roues",
-          "detail": "Carbone, jantes de 38 mm",
-          "points": 5,
-          "max": 8
-        },
-        {
-          "label": "Prolongateurs",
-          "detail": "Prolongateurs : à vérifier",
-          "points": 2,
-          "max": 6
-        },
-        {
-          "label": "Distance",
-          "detail": "Expédié par le vendeur",
-          "points": 7,
-          "max": 10
-        },
-        {
-          "label": "État et âge",
-          "detail": "Neuf, garantie constructeur",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Garantie et tranquillité",
-          "points": 8,
-          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
           "max": 8
         }
       ],
@@ -8887,115 +8777,6 @@
       "rejection": null
     },
     {
-      "id": "mv-1891576",
-      "source": "materiel-velo",
-      "url": "https://www.materiel-velo.com/1891576-velo-route-ridley-falcn-shimano-105-di2-12v-fal26d2s-dark-indigo-silver-2026.html",
-      "image": "https://www.materiel-velo.com/135674-large_default/velo-route-ridley-falcn-shimano-105-di2-12v-fal26d2s-dark-indigo-silver-2026.jpg",
-      "fallbackImage": "https://images.weserv.nl/?url=www.materiel-velo.com%2F135674-large_default%2Fvelo-route-ridley-falcn-shimano-105-di2-12v-fal26d2s-dark-indigo-silver-2026.jpg&w=800",
-      "imageKind": "annonce",
-      "title": "Ridley Falcn Shimano 105 Di2 12v Shimano RX180 FAL26D2s Dark Indigo Silver 2026",
-      "brand": "Ridley",
-      "model": "Falcn Shimano 105 Di2 12v Shimano RX180 FAL26D2s Dark Indigo",
-      "year": 2026,
-      "type": "route",
-      "size": "M",
-      "price": 2959,
-      "description": "Le Ridley Falcn FAL26D2s Dark Indigo Silver allie légèreté, performance et contrôle avec un cadre carbone de 990 g, groupe Shimano 105 Di2 et pneus jusqu’à 34 mm. Roues Shimano RX180.",
-      "city": "Livraison Materiel-velo.com",
-      "shipping": true,
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "frame": "carbone",
-      "brakes": "disque",
-      "groupset": "105-di2",
-      "aero": true,
-      "powerMeter": false,
-      "wheelDepth": 0,
-      "extensions": "inconnu",
-      "condition": "neuf",
-      "batch": 0,
-      "firstSeen": "2026-12-01",
-      "market": "neuf",
-      "originalPrice": 3499,
-      "sizesInStock": [
-        "M",
-        "S"
-      ],
-      "priceHistory": [
-        {
-          "d": "2026-12-01",
-          "p": 2959
-        }
-      ],
-      "lastSeen": "2026-12-02",
-      "parser": 5,
-      "score": 67,
-      "zone": null,
-      "distanceKm": null,
-      "scoreDetail": [
-        {
-          "label": "Prix",
-          "detail": "Sous ton budget idéal de 3 500 €",
-          "points": 25,
-          "max": 25
-        },
-        {
-          "label": "Remise",
-          "detail": "15 % de remise (prix barré 3 499 €)",
-          "points": 5,
-          "max": 10
-        },
-        {
-          "label": "Transmission",
-          "detail": "105 Di2",
-          "points": 9,
-          "max": 15
-        },
-        {
-          "label": "Cadre aéro",
-          "detail": "Cadre et cintre profilés",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Capteur de puissance",
-          "detail": "Absent",
-          "points": 0,
-          "max": 10
-        },
-        {
-          "label": "Roues",
-          "detail": "Aluminium",
-          "points": 0,
-          "max": 8
-        },
-        {
-          "label": "Prolongateurs",
-          "detail": "Prolongateurs : à vérifier",
-          "points": 2,
-          "max": 6
-        },
-        {
-          "label": "Distance",
-          "detail": "Expédié par le vendeur",
-          "points": 7,
-          "max": 10
-        },
-        {
-          "label": "État et âge",
-          "detail": "Neuf, garantie constructeur, modèle 2026",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Garantie et tranquillité",
-          "points": 8,
-          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
-          "max": 8
-        }
-      ],
-      "rejection": null
-    },
-    {
       "id": "tv-4316052",
       "source": "troc-velo",
       "url": "https://www.troc-velo.com/fr-fr/annonce/giant-propel-advanced-1-4316052",
@@ -12593,7 +12374,7 @@
           "p": 2700
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 65,
       "zone": null,
@@ -15718,7 +15499,7 @@
           "p": 3500
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 64,
       "zone": null,
@@ -27225,7 +27006,7 @@
           "p": 4299
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 61,
       "zone": null,
@@ -52646,7 +52427,7 @@
       "description": "Shimano 105 Di2, DT Swiss ARC 1600",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -52671,7 +52452,7 @@
           "p": 3899
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -73570,7 +73351,7 @@
           "p": 3199
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 69,
       "zone": null,
@@ -79685,7 +79466,7 @@
           "p": 3500
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 66,
       "zone": null,
@@ -88187,7 +87968,7 @@
           "p": 3400
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 63,
       "zone": null,
@@ -88838,7 +88619,7 @@
           "p": 3899
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 63,
       "zone": null,
@@ -104314,7 +104095,7 @@
           "p": 3700
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 60,
       "zone": null,
@@ -109148,7 +108929,7 @@
           "p": 2799
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -110114,7 +109895,7 @@
           "p": 3000
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -110660,7 +110441,7 @@
           "p": 3200
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -110746,7 +110527,7 @@
       "description": "Shimano 105 Di2, DT Swiss ARC 1600",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -110771,7 +110552,7 @@
           "p": 3299
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -112182,7 +111963,7 @@
           "p": 3800
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 59,
       "zone": null,
@@ -120159,7 +119940,7 @@
           "p": 3800
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 58,
       "zone": null,
@@ -122274,116 +122055,6 @@
         }
       ],
       "rejection": "Taille 54 incompatible"
-    },
-    {
-      "id": "cy-3708",
-      "source": "canyon",
-      "url": "https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7-axs/3708.html",
-      "image": "https://dma.canyon.com/image/upload/w_511,h_288,c_fit/b_rgb:F2F2F2/f_auto/q_auto/v1733934798/1254C816-3343-4F48-902288D0C98C843B",
-      "imageKind": "annonce",
-      "title": "Canyon Endurace CF 7 AXS",
-      "brand": "Canyon",
-      "model": "Endurace CF 7 AXS",
-      "year": 0,
-      "type": "route",
-      "size": "XS",
-      "price": 2199,
-      "description": "SRAM Rival eTap AXS RD 12s, DT Swiss Endurance LN",
-      "city": "Livraison Canyon",
-      "shipping": true,
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "frame": "carbone",
-      "brakes": "disque",
-      "groupset": "sram-axs",
-      "aero": false,
-      "powerMeter": false,
-      "wheelDepth": 0,
-      "extensions": "inconnu",
-      "condition": "neuf",
-      "batch": 0,
-      "toVerify": [
-        "Type de freins non précisé"
-      ],
-      "firstSeen": "2026-12-02",
-      "market": "neuf",
-      "originalPrice": 2699,
-      "sizesInStock": [
-        "XS"
-      ],
-      "priceHistory": [
-        {
-          "d": "2026-12-02",
-          "p": 2199
-        }
-      ],
-      "lastSeen": "2026-12-02",
-      "parser": 5,
-      "score": 57,
-      "zone": null,
-      "distanceKm": null,
-      "scoreDetail": [
-        {
-          "label": "Prix",
-          "detail": "Sous ton budget idéal de 3 500 €",
-          "points": 25,
-          "max": 25
-        },
-        {
-          "label": "Remise",
-          "detail": "19 % de remise (prix barré 2 699 €)",
-          "points": 6.3,
-          "max": 10
-        },
-        {
-          "label": "Transmission",
-          "detail": "SRAM AXS",
-          "points": 3,
-          "max": 15
-        },
-        {
-          "label": "Cadre aéro",
-          "detail": "Cadre polyvalent",
-          "points": 2,
-          "max": 8
-        },
-        {
-          "label": "Capteur de puissance",
-          "detail": "Absent",
-          "points": 0,
-          "max": 10
-        },
-        {
-          "label": "Roues",
-          "detail": "Aluminium",
-          "points": 0,
-          "max": 8
-        },
-        {
-          "label": "Prolongateurs",
-          "detail": "Prolongateurs : à vérifier",
-          "points": 2,
-          "max": 6
-        },
-        {
-          "label": "Distance",
-          "detail": "Expédié par le vendeur",
-          "points": 7,
-          "max": 10
-        },
-        {
-          "label": "État et âge",
-          "detail": "Neuf, garantie constructeur",
-          "points": 8,
-          "max": 8
-        },
-        {
-          "label": "Garantie et tranquillité",
-          "points": 8,
-          "detail": "Neuf : garantie constructeur complète, facture, aucun historique de chute",
-          "max": 8
-        }
-      ],
-      "rejection": "Taille XS incompatible"
     },
     {
       "id": "bc-27271",
@@ -131967,7 +131638,7 @@
       "description": "Shimano 105 Di2, DT Swiss P1800",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -132000,7 +131671,7 @@
           "p": 2699
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 56,
       "zone": null,
@@ -136136,7 +135807,7 @@
           "p": 3999
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 56,
       "zone": null,
@@ -142359,7 +142030,7 @@
       "description": "Shimano Ultegra Di2, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -142384,7 +142055,7 @@
           "p": 3599
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 55,
       "zone": null,
@@ -142720,7 +142391,7 @@
           "p": 3600
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 55,
       "zone": null,
@@ -142917,7 +142588,7 @@
       "description": "Shimano Ultegra Di2, DT Swiss ERC 1400 Dicut",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -142942,7 +142613,7 @@
           "p": 3849
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 55,
       "zone": null,
@@ -149181,7 +148852,7 @@
           "p": 2200
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -150051,7 +149722,7 @@
           "p": 2400
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -150913,7 +150584,7 @@
           "p": 2599
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -151324,7 +150995,7 @@
       "description": "Shimano 105 Di2, DT Swiss ERC 1600 Dicut",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -151349,7 +151020,7 @@
           "p": 2699
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -151435,7 +151106,7 @@
       "description": "Shimano 105 Di2, DT Swiss ERC 1600 Dicut",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -151460,7 +151131,7 @@
           "p": 2699
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -151978,7 +151649,7 @@
       "description": "Shimano 105 Di2, DT Swiss ERC 1600 Dicut",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105-di2",
@@ -152003,7 +151674,7 @@
           "p": 2799
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -154901,7 +154572,7 @@
       "description": "Shimano Ultegra Di2, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -154926,7 +154597,7 @@
           "p": 3699
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 54,
       "zone": null,
@@ -201666,7 +201337,7 @@
       "description": "SRAM Rival AXS Groupset, DT Swiss Endurance LN",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -201691,7 +201362,7 @@
           "p": 2299
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 48,
       "zone": null,
@@ -206583,7 +206254,7 @@
           "p": 3899
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 48,
       "zone": null,
@@ -209263,7 +208934,7 @@
       "description": "Shimano CUES RD6040, DT Swiss Endurance LN",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -209288,7 +208959,7 @@
           "p": 1599
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 47,
       "zone": null,
@@ -213373,7 +213044,7 @@
       "description": "SRAM Rival AXS Groupset, Newmen Advanced A.50",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -213398,7 +213069,7 @@
           "p": 3299
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 47,
       "zone": null,
@@ -215220,7 +214891,7 @@
       "description": "Shimano Ultegra Di2, DT Swiss ARC 1400 Dicut db",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -215245,7 +214916,7 @@
           "p": 4649
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 47,
       "zone": null,
@@ -215442,7 +215113,7 @@
       "description": "Shimano Ultegra Di2, DT Swiss ARC 1400 Dicut db",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -215467,7 +215138,7 @@
           "p": 4899
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 47,
       "zone": null,
@@ -216531,7 +216202,7 @@
       "description": "Shimano CUES RD6040, DT Swiss Endurance LN",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -216556,7 +216227,7 @@
           "p": 1649
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 46,
       "zone": null,
@@ -216642,7 +216313,7 @@
       "description": "Shimano CUES RD6040, DT Swiss Endurance LN",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -216667,7 +216338,7 @@
           "p": 1649
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 46,
       "zone": null,
@@ -219074,7 +218745,7 @@
       "description": "Shimano 105 RD-R7100 12s, NEWMEN Wheel Advanced G.34",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "105",
@@ -219098,7 +218769,7 @@
           "p": 2199
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 46,
       "zone": null,
@@ -231680,7 +231351,7 @@
           "p": 4699
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 45,
       "zone": null,
@@ -239368,7 +239039,7 @@
           "p": 5200
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -239483,7 +239154,7 @@
           "p": 5700
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -239593,7 +239264,7 @@
           "p": 6799
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 44,
       "zone": null,
@@ -245066,7 +244737,7 @@
       "description": "SRAM Rival AXS Groupset, Canyon ED 42 CF",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -245091,7 +244762,7 @@
           "p": 3799
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 42,
       "zone": null,
@@ -245717,7 +245388,7 @@
       "description": "",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -245742,7 +245413,7 @@
           "p": 4399
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 42,
       "zone": null,
@@ -248114,7 +247785,7 @@
       "description": "Shimano Ultegra Di2, DT Swiss ARC 1100 Wheel",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "ultegra-di2",
@@ -248139,7 +247810,7 @@
           "p": 4649
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 41,
       "zone": null,
@@ -250454,7 +250125,7 @@
       "description": "SRAM Rival AXS Groupset, Canyon ED 42 CF",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -250479,7 +250150,7 @@
           "p": 3899
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 40,
       "zone": null,
@@ -250811,7 +250482,7 @@
           "p": 4500
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 40,
       "zone": null,
@@ -255240,7 +254911,7 @@
           "p": 4599
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 39,
       "zone": null,
@@ -257307,7 +256978,7 @@
       "description": "SRAM Force AXS RD 12s, Zipp 303 Firecrest Hookless",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "sram-axs",
@@ -257332,7 +257003,7 @@
           "p": 4849
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 38,
       "zone": null,
@@ -259503,7 +259174,7 @@
       "description": "",
       "city": "Livraison Canyon",
       "shipping": true,
-      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
       "frame": "carbone",
       "brakes": "disque",
       "groupset": "autre",
@@ -259529,7 +259200,7 @@
           "p": 4699
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 36,
       "zone": null,
@@ -260508,7 +260179,7 @@
           "p": 5700
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -260619,7 +260290,7 @@
           "p": 5996
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -260734,7 +260405,7 @@
           "p": 6000
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 35,
       "zone": null,
@@ -260844,7 +260515,7 @@
           "p": 7499
         }
       ],
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "parser": 5,
       "score": 35,
       "zone": null,
