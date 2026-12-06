@@ -1,5 +1,37 @@
 # Journal de la veille quotidienne
 
+## Dimanche 6 décembre 2026
+
+- Canyon (neuf, lecture directe) : 30 vélos retenus pour analyse, dont 6 avec un prix barré. 140 vélos sur 3 pages de liste, 37 hors sujet (gravel, cadre seul, neuf non aéro…), 72 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 27 vélos retenus pour analyse, dont 2 avec un prix barré. 32 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 2 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 4 vélos retenus pour analyse, dont 4 avec un prix barré. 346 vélos de route sur 6 pages, 227 en Shimano Di2 ou Ultegra, 83 dans le budget, 20 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+8 nouvelles annonces analysées : 1 pertinente, 7 écartées.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **56** | [Canyon Ultimate CF 7 Di2 AERO](https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-7-di2-aero/50048033.html) | 3 699 € | M | 105 Di2 | Hors zone | Livraison Canyon | Canyon |
+
+À vérifier avant de contacter le vendeur :
+
+- Canyon Ultimate CF 7 Di2 AERO : type de freins non précisé ; année non précisée
+
+Écartées :
+
+- [Canyon Aeroad CF SL AXS Special Edition 4](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-axs-stealth-special-4/4799.html), 2 999 € : Taille XL, 2XL incompatible
+- [Canyon Aeroad CF SL AXS Special Edition 3](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-axs-stealth-special-3/4798.html), 2 999 € : Taille XS, 2XL incompatible
+- [Canyon Ultimate CF 7](https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-7/50053676.html), 2 649 € : Taille XL incompatible
+- [Canyon Ultimate CF SLX 8 Di2](https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-slx-8-di2/50041880.html), 4 499 € : Taille L incompatible
+- [Vélo de Route Cube Agree C:62 One Shimano 105 Di2 12V 700 mm Bleu Midnight 2027](https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3359003-velo_de_route_cube_agree_c_62_one_shimano_105_di2_12v_700_mm_bleu_midnight_2027), 2 999 € : Taille 58, 60, 62 incompatible
+- [Vélo de Ville Électrique O2feel Duma 4.2 Shimano Essa 8V 730 Wh 27.5'' Bleu Deep](https://www.alltricks.fr/F-187976-velo-ville_voyage_vtc/P-3328616-velo_de_ville_electrique_o2feel_duma_4_2_shimano_essa_8v_730_wh_27_5___bleu_deep), 2 099 € : Groupe non retenu (Autre groupe)
+- [Vélo de Route Megamo Pulse 07 Sram Rival AXS 12V 700 mm Rouge 2026](https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3152225-velo_de_route_megamo_pulse_07_sram_rival_axs_12v_700_mm_rouge_2026), 4 201 € : Groupe non retenu (SRAM AXS)
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Samedi 5 décembre 2026
 
 - Canyon (neuf, lecture directe) : 32 vélos retenus pour analyse, dont 8 avec un prix barré. 150 vélos sur 3 pages de liste, 40 hors sujet (gravel, cadre seul, neuf non aéro…), 77 hors budget, 2 fiches ouvertes pour le stock par taille.
