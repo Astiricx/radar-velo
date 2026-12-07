@@ -1,5 +1,23 @@
 # Journal de la veille quotidienne
 
+## Lundi 7 décembre 2026
+
+- Canyon (neuf, lecture directe) : 34 vélos retenus pour analyse, dont 6 avec un prix barré. 147 vélos sur 3 pages de liste, 39 hors sujet (gravel, cadre seul, neuf non aéro…), 73 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 28 vélos retenus pour analyse, dont 2 avec un prix barré. 33 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 2 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 5 vélos retenus pour analyse, dont 5 avec un prix barré. 346 vélos de route sur 6 pages, 227 en Shimano Di2 ou Ultegra, 83 dans le budget, 20 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+1 nouvelle annonce analysée : 0 pertinente, 1 écartée.
+
+Écartées :
+
+- [Vélo de Route Orbea Orca M21eTEAM Sram Force AXS 12V 700 mm Vert Escape 2026](https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3182624-velo_de_route_orbea_orca_m21eteam_sram_force_axs_12v_700_mm_vert_escape_2026), 5 000 € : Au-dessus du budget, même avec la marge acceptée pour le neuf (5 000 € pour 4 950 €)
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Dimanche 6 décembre 2026
 
 - Canyon (neuf, lecture directe) : 30 vélos retenus pour analyse, dont 6 avec un prix barré. 140 vélos sur 3 pages de liste, 37 hors sujet (gravel, cadre seul, neuf non aéro…), 72 hors budget, 2 fiches ouvertes pour le stock par taille.
