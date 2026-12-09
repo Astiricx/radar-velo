@@ -1,5 +1,19 @@
 # Journal de la veille quotidienne
 
+## Mercredi 9 décembre 2026
+
+- Canyon (neuf, lecture directe) : 40 vélos retenus pour analyse, dont 6 avec un prix barré. 156 vélos sur 3 pages de liste, 40 hors sujet (gravel, cadre seul, neuf non aéro…), 75 hors budget, 3 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 26 vélos retenus pour analyse, dont 2 avec un prix barré. 33 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 2 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 7 vélos retenus pour analyse, dont 7 avec un prix barré. 343 vélos de route sur 6 pages, 224 en Shimano Di2 ou Ultegra, 83 dans le budget, 20 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+0 nouvelle annonce analysée : 0 pertinente, 0 écartée.
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Mardi 8 décembre 2026
 
 - Canyon (neuf, lecture directe) : 45 vélos retenus pour analyse, dont 6 avec un prix barré. 162 vélos sur 3 pages de liste, 40 hors sujet (gravel, cadre seul, neuf non aéro…), 76 hors budget, 2 fiches ouvertes pour le stock par taille.
