@@ -1,5 +1,28 @@
 # Journal de la veille quotidienne
 
+## Jeudi 10 décembre 2026
+
+- Canyon (neuf, lecture directe) : 48 vélos retenus pour analyse, dont 6 avec un prix barré. 178 vélos sur 3 pages de liste, 47 hors sujet (gravel, cadre seul, neuf non aéro…), 81 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 25 vélos retenus pour analyse, dont 2 avec un prix barré. 33 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 2 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 5 vélos retenus pour analyse, dont 5 avec un prix barré. 346 vélos de route sur 6 pages, 226 en Shimano Di2 ou Ultegra, 84 dans le budget, 21 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+6 nouvelles annonces analysées : 0 pertinente, 6 écartées.
+
+Écartées :
+
+- [Canyon Endurace CF 7 LTD](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-7-ltd/4375.html), 1 999 € : Taille 3XS, 2XS incompatible
+- [Canyon Ultimate CF 7 AXS](https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-7-axs/50053955.html), 4 299 € : Taille XS incompatible
+- [Canyon Aeroad CF SLX 7 Di2](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-slx-7-di2/50053768.html), 4 649 € : Au-dessus du budget maximum (4 649 € pour 4 500 €)
+- [Canyon Endurace CF SLX 7 AXS](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-7-axs/50053808.html), 3 799 € : Taille S incompatible
+- [Canyon Ultimate CF 7 Di2 AERO](https://www.canyon.com/fr-fr/promo-velos/route/ultimate-cf-7-di2-aero/50045892.html), 3 499 € : Taille XL incompatible
+- [Canyon Endurace CF SLX 7 Di2](https://www.canyon.com/fr-fr/promo-velos/route/endurace-cf-slx-7-di2/50053420.html), 3 799 € : Taille S incompatible
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Mercredi 9 décembre 2026
 
 - Canyon (neuf, lecture directe) : 40 vélos retenus pour analyse, dont 6 avec un prix barré. 156 vélos sur 3 pages de liste, 40 hors sujet (gravel, cadre seul, neuf non aéro…), 75 hors budget, 3 fiches ouvertes pour le stock par taille.
