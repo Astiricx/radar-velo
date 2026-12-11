@@ -1,5 +1,28 @@
 # Journal de la veille quotidienne
 
+## Vendredi 11 décembre 2026
+
+- Canyon (neuf, lecture directe) : 53 vélos retenus pour analyse, dont 6 avec un prix barré. 185 vélos sur 3 pages de liste, 48 hors sujet (gravel, cadre seul, neuf non aéro…), 82 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 25 vélos retenus pour analyse, dont 2 avec un prix barré. 33 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 2 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 12 vélos retenus pour analyse, dont 11 avec un prix barré. 346 vélos de route sur 6 pages, 226 en Shimano Di2 ou Ultegra, 84 dans le budget, 21 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+3 nouvelles annonces analysées : 1 pertinente, 2 écartées.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **61** | [Trek Madone SL 6 8e Gen Shimano 105 Di2 12v Bontrager Aeolus Elite 50 Era White 2027](https://www.materiel-velo.com/1894263-velo-route-trek-madone-sl-6-8e-gen-shimano-105-di2-12v-bontrager-aeolus-elite-50-era-white-2027.html) | 4 299 € | M | 105 Di2 | Hors zone | Livraison Materiel-velo.com | Materiel-velo.com |
+
+Écartées :
+
+- [Canyon Aeroad CF SLX 7 Di2](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-slx-7-di2/50041924.html), 3 599 € : Taille S incompatible
+- [Canyon Aeroad CF SL AXS Special Edition 1](https://www.canyon.com/fr-fr/promo-velos/route/aeroad-cf-sl-axs-special-edition-1/50056689.html), 2 699 € : Taille L incompatible
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Jeudi 10 décembre 2026
 
 - Canyon (neuf, lecture directe) : 48 vélos retenus pour analyse, dont 6 avec un prix barré. 178 vélos sur 3 pages de liste, 47 hors sujet (gravel, cadre seul, neuf non aéro…), 81 hors budget, 2 fiches ouvertes pour le stock par taille.
