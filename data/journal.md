@@ -1,5 +1,23 @@
 # Journal de la veille quotidienne
 
+## Samedi 12 décembre 2026
+
+- Canyon (neuf, lecture directe) : 51 vélos retenus pour analyse, dont 6 avec un prix barré. 179 vélos sur 3 pages de liste, 46 hors sujet (gravel, cadre seul, neuf non aéro…), 80 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 23 vélos retenus pour analyse, dont 2 avec un prix barré. 32 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 2 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 3 vélos retenus pour analyse, dont 3 avec un prix barré. 346 vélos de route sur 6 pages, 225 en Shimano Di2 ou Ultegra, 84 dans le budget, 21 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+1 nouvelle annonce analysée : 1 pertinente, 0 écartée.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **59** | [Ridley Falcn RS Shimano Ultegra Di2 12v Forza Skiron FRS26D3s](https://www.materiel-velo.com/1896478-velo-route-ridley-falcn-rs-shimano-ultegra-di2-12v-forza-skiron-frs26d3s.html) | 4 690 € | M | Ultegra Di2 | Hors zone | Livraison Materiel-velo.com | Materiel-velo.com |
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Vendredi 11 décembre 2026
 
 - Canyon (neuf, lecture directe) : 53 vélos retenus pour analyse, dont 6 avec un prix barré. 185 vélos sur 3 pages de liste, 48 hors sujet (gravel, cadre seul, neuf non aéro…), 82 hors budget, 2 fiches ouvertes pour le stock par taille.
