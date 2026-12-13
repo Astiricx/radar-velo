@@ -1,5 +1,27 @@
 # Journal de la veille quotidienne
 
+## Dimanche 13 décembre 2026
+
+- Canyon (neuf, lecture directe) : 46 vélos retenus pour analyse, dont 6 avec un prix barré. 168 vélos sur 3 pages de liste, 44 hors sujet (gravel, cadre seul, neuf non aéro…), 76 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 21 vélos retenus pour analyse, dont 2 avec un prix barré. 30 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 2 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 5 vélos retenus pour analyse, dont 5 avec un prix barré. 346 vélos de route sur 6 pages, 225 en Shimano Di2 ou Ultegra, 84 dans le budget, 21 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+2 nouvelles annonces analysées : 1 pertinente, 1 écartée.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **69** | [Trek Madone SL 6 8e Gen Shimano 105 Di2 12v Bontrager Aeolus Elite 50 Matte Cobalt Blue Black Living Coral 2027](https://www.materiel-velo.com/1894262-velo-route-trek-madone-sl-6-8e-gen-shimano-105-di2-12v-bontrager-aeolus-elite-50-matte-cobalt-blue-black-living-coral-2027.html) | 3 799 € | M | 105 Di2 | Hors zone | Livraison Materiel-velo.com | Materiel-velo.com |
+
+Écartées :
+
+- [Vélo de Route Cannondale SuperSix EVO 5 Shimano 105 Di2 12V 700 mm Gris/Noir Raw 2026Vélo de Route Cannondale SuperSix EVO 5 Shimano 105 Di…](https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3335581-velo_de_route_cannondale_supersix_evo_5_shimano_105_di2_12v_700_mm_gris_noir_raw_2026velo_de_route_cannondale_supersix_evo_5_shimano_105_di2_12v_700_mm_gris_noir_raw_2026), 4 499 € : Vélo neuf au cadre non aéro (tu exiges un cadre aéro pour le neuf)
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Samedi 12 décembre 2026
 
 - Canyon (neuf, lecture directe) : 51 vélos retenus pour analyse, dont 6 avec un prix barré. 179 vélos sur 3 pages de liste, 46 hors sujet (gravel, cadre seul, neuf non aéro…), 80 hors budget, 2 fiches ouvertes pour le stock par taille.
