@@ -1,5 +1,23 @@
 # Journal de la veille quotidienne
 
+## Mardi 15 décembre 2026
+
+- Canyon (neuf, lecture directe) : 44 vélos retenus pour analyse, dont 6 avec un prix barré. 161 vélos sur 3 pages de liste, 44 hors sujet (gravel, cadre seul, neuf non aéro…), 71 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 22 vélos retenus pour analyse, dont 3 avec un prix barré. 31 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 3 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 2 avec un prix barré. 344 vélos de route sur 6 pages, 225 en Shimano Di2 ou Ultegra, 84 dans le budget, 21 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 1 avec un prix barré. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+1 nouvelle annonce analysée : 0 pertinente, 1 écartée.
+
+Écartées :
+
+- [Vélo de Route Megamo Raise 05 Shimano Ultegra Di2 700 mm Noir/Gris/Blanc 2026](https://www.alltricks.fr/F-41505-velos-route-_-cyclocross-_-triathlon/P-3231003-velo_de_route_megamo_raise_05_shimano_ultegra_di2_700_mm_noir_gris_blanc_2026), 4 199 € : Vélo neuf au cadre non aéro (tu exiges un cadre aéro pour le neuf)
+
+Avertissements :
+
+- Collecte Apify sautée : 4,15 $ déjà consommés ce mois-ci, pour un plafond fixé à 4,00 $ (crédit du compte : 5,00 $).
+
 ## Dimanche 13 décembre 2026
 
 - Canyon (neuf, lecture directe) : 46 vélos retenus pour analyse, dont 6 avec un prix barré. 168 vélos sur 3 pages de liste, 44 hors sujet (gravel, cadre seul, neuf non aéro…), 76 hors budget, 2 fiches ouvertes pour le stock par taille.
