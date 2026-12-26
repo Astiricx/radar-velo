@@ -1,5 +1,157 @@
 # Journal de la veille quotidienne
 
+## Samedi 26 décembre 2026
+
+- Crédit Apify consommé ce mois-ci avant la collecte : 1,79 $ sur 5,00 $.
+- Leboncoin : 60 annonces lues sur toute la France, les plus récentes (60 au plus).
+- buycycle : 120 annonces lues (route, carbone, disques, tailles M et L, 120 au plus).
+- Troc-Vélo : appels JSON relevés sur la page de liste (piste d'API interne) : https://api.troc-velo.com/api/category_product_counters (200), https://collector.appconsent.io/hello (200), https://api.troc-velo.com/api/category_product_counters, https://www.troc-velo.com/fr-fr?_rsc=eOPycq5ES9Tk-Ef7, https://www.troc-velo.com/fr-fr?_rsc=98k9ImSaZn-7AJ0l.
+- Troc-Vélo (navigateur Puppeteer Scraper d’Apify) : 54 annonces sur la liste (2 pages), 10 fiches ouvertes. Tri de la liste : 5 déjà analysées, 23 hors budget, 15 d'une autre taille, 2 sans taille ni groupe cité, 1 trop loin sans livraison, 8 à ouvrir (6 annonces « à la une » répétées d'une page à l'autre, comptées une fois). API de recherche : 300 annonces récentes lues, 25 déjà sur la page, 15 déjà analysées, 130 hors budget, 83 d'une autre taille, 16 sans groupe retenu cité, 31 candidates.
+- Decathlon Occasion (Cheerio Scraper d’Apify) : 123 annonces sur la liste (3 pages), 0 fiche ouverte.
+- Canyon (neuf, lecture directe) : 41 vélos retenus pour analyse, dont 8 avec un prix barré. 181 vélos sur 3 pages de liste, 46 hors sujet (gravel, cadre seul, neuf non aéro…), 92 hors budget, 2 fiches ouvertes pour le stock par taille.
+- Alltricks (neuf, lecture directe) : 24 vélos retenus pour analyse, dont 3 avec un prix barré. 31 vélos neufs sur 4 listes (Di2, Ultegra, carbone), dont 3 en promotion.
+- Rose (neuf, lecture directe) : 0 vélo retenu pour analyse. 0 vélos en promotion, 0 de route, 0 dans le budget, 0 fiche ouverte.
+- Materiel-velo.com (neuf, lecture directe) : 2 vélos retenus pour analyse, dont 2 avec un prix barré. 355 vélos de route sur 6 pages, 230 en Shimano Di2 ou Ultegra, 87 dans le budget, 21 au cadre aéro, 15 fiches ouvertes pour le stock par taille.
+- Vélo Brival (neuf, lecture directe) : 1 vélo retenu pour analyse. 454 vélos de route course et aéro, 251 en Shimano Di2 ou Ultegra, 20 en stock dans le budget, 3 au cadre aéro, 13 vérifications de stock par taille.
+
+102 nouvelles annonces analysées : 27 pertinentes, 75 écartées.
+
+| Score | Annonce | Prix | Taille | Transmission | Zone | Lieu | Source |
+| ---: | --- | ---: | --- | --- | --- | --- | --- |
+| **78** | [Wilier Vélo Wilier Filante SLR Groupama-FDJ Di2 2025](https://buycycle.com/fr-fr/product/filante-slr-shimano-ultegra-di2-r8170-2x12s-2025-92832) | 2 950 € | M | Ultegra Di2, capteur | Hors zone | Le Breuil-Bernard, France (livraison buycycle) | buycycle |
+| **75** | [Lapierre Aerostorm DRS T.M Dura-Ace Di2](https://www.troc-velo.com/fr-fr/annonce/lapierre-aerostorm-drs-t-m-dura-ace-di2-4332490) | 2 799 € | M | Dura-Ace Di2, capteur | Saint-Nazaire et Loire-Atlantique | rennes (35000) (102 km de Saint-Nazaire) | Troc-Vélo |
+| **74** | [Giant TCR Advanced Pro 0](https://www.troc-velo.com/fr-fr/annonce/giant-tcr-advanced-pro-0-4332399) | 2 300 € | M | Ultegra Di2, capteur | À moins de 3 h de train | Chapelle viviers (86300) (33 km de Poitiers, livraison) | Troc-Vélo |
+| **71** | [Ridley Dean Fast di2 + capteur puissance](https://www.leboncoin.fr/ad/velos/3335445693) | 1 500 € | M | Ultegra Di2, capteur | Saint-Nazaire et Loire-Atlantique | Herbignac (21 km de Saint-Nazaire, livraison) | Leboncoin |
+| **71** | [Wilier filante slr](https://www.troc-velo.com/fr-fr/annonce/wilier-filante-slr-4332207) | 2 500 € | M | Dura-Ace Di2 | Région parisienne | Roissy-en-Brie (77680) (24 km de Paris, livraison) | Troc-Vélo |
+| **69** | [Wilier FILANTE SL SHIMANO ULTEGRA 8170 DI2 12S 2024](https://buycycle.com/fr-fr/product/filante-sl-shimano-ultegra-8170-di2-12s-2024-89632) | 2 300 € | M | Ultegra Di2 | Hors zone | Pesaro, Italy (livraison buycycle) | buycycle |
+| **66** | [Van Rysel RCR-F 2025 – Dura-Ace Di2 – Swiss Side HADRON 625 – Capteur de puissance ROTOR en carbone](https://www.troc-velo.com/fr-fr/annonce/van-rysel-rcr-r-pro-sram-red-zipp-353-nsw-taille-54-cm-4331839) | 4 350 € | M | Dura-Ace Di2, capteur | Hors zone | Paulhaguet (43230) (414 km de Paris, livraison) | Troc-Vélo |
+| **65** | [Megamo Raise 15 CW 2026](https://www.leboncoin.fr/ad/velos/3335475643) | 2 950 € | M | 105 Di2, capteur | À moins de 3 h de train | Villeneuve-lès-Avignon (5 km de Avignon) | Leboncoin |
+| **62** | [Ridley Noah Disc - Shimano Ultegra 2x11sp 2024](https://buycycle.com/fr-fr/product/noah-disc-shimano-ultegra-2x11sp-2024-63629) | 1 999 € | M | Ultegra mécanique | Hors zone | Andernach, Germany (livraison buycycle) | buycycle |
+| **62** | [Bianchi Infinito CV Ultegra Di2 2022](https://buycycle.com/fr-fr/product/infinito-cv-ultegra-di2-2022-96125) | 2 500 € | 57 | Ultegra Di2 | Hors zone | Pioraco, Italy (livraison buycycle) | buycycle |
+| **60** | [Trek Madone SL6 T.M NEUF](https://www.troc-velo.com/fr-fr/annonce/trek-madone-sl6-t-m-neuf-4310367) | 3 699 € | M | 105 Di2 | Saint-Nazaire et Loire-Atlantique | rennes (35000) (102 km de Saint-Nazaire) | Troc-Vélo |
+| **59** | [LOOK 795 LIGHT carbone – Ultegra Di2 – Roval carbone 60 mm – Taille M](https://www.leboncoin.fr/ad/velos/3335381679) | 2 200 € | M | Ultegra Di2 | Région parisienne | Reims (130 km de Paris) | Leboncoin |
+| **59** | [Giant Defy Advanced 1 2024](https://buycycle.com/fr-fr/product/defy-advanced-1-2024-61768) | 2 000 € | M | 105 Di2 | Hors zone | Raamsdonksveer, Netherlands (livraison buycycle) | buycycle |
+| **58** | [Megamo RAISE 15 CW 2026](https://buycycle.com/fr-fr/product/raise-15-cw-2026-65392) | 2 950 € | M | 105 Di2 | Hors zone | Villeneuve-lès-Avignon, France (livraison buycycle) | buycycle |
+| **58** | [Cervelo R5 Dura-Ace Di2 54](https://www.troc-velo.com/fr-fr/annonce/cervelo-r5-dura-ace-di2-54-4332470) | 4 350 € | M | Dura-Ace Di2 | Région parisienne | MARNE-LA-VALLÉE (77000) (46 km de Paris) | Troc-Vélo |
+| **57** | [SPECIALIZED Aethos Pro 2024 Taille 54 - Vélo Route Musculaire reconditionné \| 15 jours pour essayer](https://www.leboncoin.fr/ad/velos/3335476435) | 2 699 € | M | Ultegra Di2 | Région parisienne | Paris (sur place à Paris, livraison) | Leboncoin |
+| **57** | [Clm orbea ordu](https://www.leboncoin.fr/ad/velos/3335439855) | 3 100 € | M | 105 Di2 | À moins de 3 h de train | Angoulême (sur place à Angoulême) | Leboncoin |
+| **57** | [Scott Addict RC 15 2020 con Dt Swiss erc 1100 45 Dicut](https://buycycle.com/fr-fr/product/addict-rc-15-2020-43222) | 3 499 € | 56 | Ultegra Di2 | Hors zone | Muriedas, Spain (livraison buycycle) | buycycle |
+| **56** | [kozo sk 02 2027](https://buycycle.com/fr-fr/product/kozo-sk-02-20276b2f9eea747a7-33130) | 1 750 € | M | 105 Di2 | Hors zone | Perugia, Italy (livraison buycycle) | buycycle |
+| **55** | [SPECIALIZED Aethos Pro 2024 Taille 54 - Vélo Route Musculaire \| Disponible aussi à la location](https://www.leboncoin.fr/ad/velos/3335459932) | 2 699 € | M | Ultegra Di2 | À moins de 3 h de train | Bordeaux (sur place à Bordeaux, livraison) | Leboncoin |
+| **55** | [Giant defy advenced pro 1](https://www.leboncoin.fr/ad/velos/3296320954) | 2 800 € | M | Ultegra Di2 | Hors zone | Limoges (310 km de Saint-Nazaire, livraison) | Leboncoin |
+| **55** | [Giant TCR Advanced Pro Disc 0 Di2 2023](https://buycycle.com/fr-fr/product/tcr-advanced-pro-disc-0-di2-2023-70742) | 2 400 € | M | Ultegra Di2 | Hors zone | Ledegem, Belgium (livraison buycycle) | buycycle |
+| **54** | [Cervelo R5 Dura-Ace Di2 54](https://www.leboncoin.fr/ad/velos/3335452974) | 4 350 € | M | Dura-Ace Di2 | Région parisienne | Paris (3 km de Paris) | Leboncoin |
+| **54** | [Giant Tcr Advanced 1 2018](https://buycycle.com/fr-fr/product/giant-tcr6b2fc3f48e518-74266) | 1 650 € | M | Ultegra mécanique | Hors zone | Wrocław, Poland (livraison buycycle) | buycycle |
+| **54** | [Scott Addict RC 20 2024](https://buycycle.com/fr-fr/product/addict-rc-20-2026-87087) | 3 900 € | M | Ultegra Di2 | Hors zone | Bassano Del Grappa, Italy (livraison buycycle) | buycycle |
+| **51** | [Vélo de course carbone BMC](https://www.leboncoin.fr/ad/velos/3292415660) | 3 900 € | M | 105 Di2 | Hors zone | Nice (686 km de Paris, livraison) | Leboncoin |
+| **49** | [Vélo de course](https://www.leboncoin.fr/ad/velos/3335391600) | 1 500 € | M | Ultegra mécanique | Région parisienne | Vailly-sur-Aisne (105 km de Paris, livraison) | Leboncoin |
+
+À vérifier avant de contacter le vendeur :
+
+- Wilier Vélo Wilier Filante SLR Groupama-FDJ Di2 2025 : frais de port buycycle à vérifier ; taille à confirmer : m déclarée, s dans la description
+- Lapierre Aerostorm DRS T.M Dura-Ace Di2 : matériau du cadre non précisé ; type de freins non précisé ; année non précisée
+- Giant TCR Advanced Pro 0 : année non précisée
+- Ridley Dean Fast di2 + capteur puissance : matériau du cadre non précisé ; type de freins non précisé ; année non précisée
+- Wilier FILANTE SL SHIMANO ULTEGRA 8170 DI2 12S 2024 : frais de port buycycle à vérifier
+- Megamo Raise 15 CW 2026 : taille à confirmer : m déclarée, 54 dans la description
+- Ridley Noah Disc - Shimano Ultegra 2x11sp 2024 : frais de port buycycle à vérifier
+- Bianchi Infinito CV Ultegra Di2 2022 : frais de port buycycle à vérifier
+- Trek Madone SL6 T.M NEUF : année non précisée
+- LOOK 795 LIGHT carbone – Ultegra Di2 – Roval carbone 60 mm – Taille M : type de freins non précisé ; année non précisée
+- Giant Defy Advanced 1 2024 : frais de port buycycle à vérifier
+- Megamo RAISE 15 CW 2026 : frais de port buycycle à vérifier
+- Cervelo R5 Dura-Ace Di2 54 : taille à confirmer : m déclarée, 54 dans la description
+- SPECIALIZED Aethos Pro 2024 Taille 54 - Vélo Route Musculaire reconditionné \| 15 jours pour essayer : taille à confirmer : m déclarée, 54 dans la description
+- Clm orbea ordu : gamme du groupe di2 non précisée (105, ultegra ou dura-ace)
+- Scott Addict RC 15 2020 con Dt Swiss erc 1100 45 Dicut : frais de port buycycle à vérifier
+- kozo sk 02 2027 : frais de port buycycle à vérifier
+- SPECIALIZED Aethos Pro 2024 Taille 54 - Vélo Route Musculaire \| Disponible aussi à la location : taille à confirmer : m déclarée, 54 dans la description
+- Giant defy advenced pro 1 : type de freins non précisé
+- Giant TCR Advanced Pro Disc 0 Di2 2023 : frais de port buycycle à vérifier
+- Cervelo R5 Dura-Ace Di2 54 : taille à confirmer : m déclarée, 54 dans la description
+- Giant Tcr Advanced 1 2018 : frais de port buycycle à vérifier
+- Scott Addict RC 20 2024 : frais de port buycycle à vérifier
+- Vélo de course carbone BMC : taille à confirmer : m déclarée, xs dans la description ; année non précisée
+- Vélo de course : matériau du cadre non précisé ; type de freins non précisé ; année non précisée
+
+Écartées :
+
+- [MEGAMO Pulse Elite 05 vélo route carbone Ultegra Di2 taille M (54)](https://www.leboncoin.fr/ad/velos/3323920726), 2 600 € : Hors de tes zones et à plus de 3 h de train (356 km de Paris), sans livraison
+- [Factor ostro vam](https://www.leboncoin.fr/ad/velos/3335496300), 4 100 € : Groupe non retenu (SRAM AXS)
+- [CANNONDALE Synapse Carbon 3 SmartSense 2026 - Vélo Route Musculaire \| Disponible aussi à la location](https://www.leboncoin.fr/ad/velos/3335490174:ff07bdcd-612a-4fbc-bbd9-b5c5b74b39a2), 2 849 € : Groupe non retenu (SRAM AXS)
+- [Vélo de route Scott addict 40](https://www.leboncoin.fr/ad/velos/3335480783), 2 500 € : Hors de tes zones et à plus de 3 h de train (265 km de Paris), sans livraison
+- [NEUF CUBE Agree C:62 SLX nightshift´n´prism](https://www.leboncoin.fr/ad/velos/3322736710), 3 890 € : Groupe non retenu (SRAM AXS)
+- [CANNONDALE Synapse Carbon 3 SmartSense 2026 - Garantie 24 mois \| Vélo Route Musculaire](https://www.leboncoin.fr/ad/velos/3335461590:a6c67306-691f-4dfa-b62f-3ef1e8454fb6), 2 849 € : Groupe non retenu (SRAM AXS)
+- [Adris vitesse](https://www.leboncoin.fr/ad/velos/3335459044), 3 250 € : Hors de tes zones et à plus de 3 h de train (198 km de Saint-Nazaire), sans livraison
+- [Vélo carbone grx 2 × 12](https://www.leboncoin.fr/ad/velos/3330145881), 1 600 € : Groupe non retenu (Shimano GRX)
+- [Bmc slr01 sram force e1](https://www.leboncoin.fr/ad/velos/3335451483), 3 500 € : Groupe non retenu (SRAM AXS)
+- [Vélo de route neuf \| FOCUS IZALCO MAX 8.9 Rouge M - 2026](https://www.leboncoin.fr/ad/velos/3297718371), 4 299 € : Groupe non retenu (SRAM AXS)
+- [Specialized Tarmac Pro SL5 Ultegra Di2](https://www.leboncoin.fr/ad/velos/3335450834), 1 800 € : Hors de tes zones et à plus de 3 h de train (423 km de Saint-Nazaire), sans livraison
+- [Pinarello prince fx 2013 ultegra di2](https://www.leboncoin.fr/ad/velos/3335443607), 3 300 € : Type hors critères (Contre-la-montre / triathlon)
+- [Vélo de route](https://www.leboncoin.fr/ad/velos/3335439232), 1 500 € : Freins à patins
+- [Specialized Crux comp](https://www.leboncoin.fr/ad/velos/3321867635), 3 246 € : Groupe non retenu (Shimano GRX)
+- [Origine Axxome RS2](https://www.leboncoin.fr/ad/velos/3335434562), 1 500 € : Freins à patins
+- [CANNONDALE Synapse Carbon 3 SmartSense 2026 - Vélo Route Musculaire reconditionné \| 15 jours pour essayer](https://www.leboncoin.fr/ad/velos/3335430905:978bfc4a-d412-48f0-9744-f1d8e623cbcd), 2 849 € : Groupe non retenu (SRAM AXS)
+- [Canyon Speedmax CF7 disc taille M 2024](https://www.leboncoin.fr/ad/velos/3335422328), 3 350 € : Type hors critères (Contre-la-montre / triathlon)
+- [Grave race cyclocross](https://www.leboncoin.fr/ad/velos/3335422177), 3 200 € : Groupe non retenu (Shimano GRX)
+- [CERVELO Soloist Disc Taille 54, vélo de course carbone route](https://www.leboncoin.fr/ad/velos/3128218323), 3 999 € : Hors de tes zones et à plus de 3 h de train (425 km de Saint-Nazaire), sans livraison
+- [Nakamura Allroad team Carbone](https://www.leboncoin.fr/ad/velos/3335406586), 1 500 € : Groupe non retenu (SRAM AXS)
+- [CANNONDALE Topstone Carbon 2 AXS SmartSense 2026 - Garantie 24 mois \| Vélo Gravel Musculaire](https://www.leboncoin.fr/ad/velos/3335386948:162857ba-b135-43e9-8dc3-dab7fbe6bb53), 2 749 € : Groupe non retenu (SRAM AXS)
+- [Vélo Giant Propel ADVANCED SL](https://www.leboncoin.fr/ad/velos/3335386152), 3 300 € : Groupe non retenu (SRAM AXS)
+- [CANNONDALE Topstone Carbon 2 AXS SmartSense 2026 - Vélo Gravel Musculaire \| Disponible aussi à la location](https://www.leboncoin.fr/ad/velos/3335377781:da510fe6-375d-4829-b7e7-714f0fbda83e), 2 749 € : Groupe non retenu (SRAM AXS)
+- [3T Exploro Ultra](https://www.leboncoin.fr/ad/velos/3101939478), 1 800 € : Groupe non retenu (SRAM AXS)
+- [Velo route giant tcr advanced pro 1](https://www.leboncoin.fr/ad/velos/3335370742), 2 500 € : Hors de tes zones et à plus de 3 h de train (576 km de Saint-Nazaire), sans livraison
+- [Parfait état Vélo de course / route en Carbone - BMC Team Machine SLR Four modèle 2026- taille 54(M) - Equipé full Shimano 105 12v R7100](https://www.leboncoin.fr/ad/velos/3335370321), 1 650 € : Freins à patins
+- [Vélo route carbone - voice echo 2](https://www.leboncoin.fr/ad/velos/3335357614), 2 900 € : Groupe non retenu (105 mécanique)
+- [Vélo de route et gravel look optimum 765+](https://www.leboncoin.fr/ad/velos/3335355276), 1 700 € : Groupe non retenu (105 mécanique)
+- [Kit cadre specialized tarmac sl8](https://www.leboncoin.fr/ad/velos/3335352961), 2 800 € : Groupe non retenu (Autre groupe)
+- [Xelius DRS 8.0 Lapierre](https://www.leboncoin.fr/ad/velos/3335351795), 4 199 € : Groupe non retenu (SRAM AXS)
+- [Cannondale SuperSix EVO 2 2026](https://buycycle.com/fr-fr/product/supersix-evo-2-2026-23654), 3 600 € : Taille 54 incompatible
+- [CUBE AGREE C:62, PRO 2025](https://buycycle.com/fr-fr/product/agree-c62-pro-2025-16397), 2 595 € : Taille 53 incompatible
+- [Look 795 BLADE RS BLEU ULTEGRA 11 2024](https://buycycle.com/fr-fr/product/795-blade-rs-bleu-ultegra-11688b8265220e3-31486), 2 899 € : Taille L incompatible
+- [Bianchi Specialissima 2023](https://buycycle.com/fr-fr/product/specialissima-80988), 2 750 € : Taille 53 incompatible
+- [Bianchi Specialissima PRO Ultegra Di2 2024](https://buycycle.com/fr-fr/product/specialissima-pro-ultegra-di2-2024-95629), 3 400 € : Taille 53 incompatible
+- [Trek Madone SL 7 Gen 8 2027](https://buycycle.com/fr-fr/product/madone-sl-7-gen-8-2027-98122), 3 950 € : Taille ? incompatible
+- [Giant TCR Advanced SL Disc 1 2022](https://buycycle.com/fr-fr/product/tcr-advanced-sl-disc-1-2022-21170), 2 500 € : Taille ? incompatible
+- [Orbea ORCA AERO M35iLTD PWR 2025](https://buycycle.com/fr-fr/product/orca-aero-m35iltd-pwr-2025-98085), 3 800 € : Taille 55 incompatible
+- [Trek Émonda SL 7 Force AXS Carbon 2023](https://buycycle.com/fr-fr/product/trek-emonda-sl-7-force-axs-carbon6b2fa6ce2a27b-84909), 3 699 € : Taille 54 incompatible
+- [Wilier 0 SL SHIMANO ULTEGRA R8020 2021](https://buycycle.com/fr-fr/product/0-sl-shimano-ultegra-r8020-2021-28849), 1 900 € : Taille L incompatible
+- [Trek Domane SL 6 Gen 4 2026](https://buycycle.com/fr-fr/product/domane-sl-6-gen-4-2026-45822), 2 600 € : Taille 54 incompatible
+- [Giant TCR Advanced Pro 0 Di2 2025](https://buycycle.com/fr-fr/product/tcr-advanced-pro-0-di2-2025-45286), 2 500 € : Taille ? incompatible
+- [Specialized Tarmac SL7 Comp - Rival eTap AXS 2022](https://buycycle.com/fr-fr/product/tarmac-sl7-comp-rival-etap-axs-2022-48686), 3 650 € : Taille 58 incompatible
+- [Specialized Roubaix Shimano Ultegra Di2 2016](https://buycycle.com/fr-fr/product/roubaix-shimano-ultegra-di2-29119), 1 800 € : Taille 54 incompatible
+- [Scott Addict rc 20 eRIDE 2025](https://buycycle.com/fr-fr/product/addict-eride-57082), 3 493 € : Taille 54 incompatible
+- [Trek Émonda SL 7 2023](https://buycycle.com/fr-fr/product/emonda-sl-7-2023-23821), 2 750 € : Taille 58 incompatible
+- [Cube Litening C:68X Air 58 Custom Ultegra Di2 2026](https://buycycle.com/fr-fr/product/cube-litening-c68x-air-58-custom-ultegra-di26b2f8fbbe0bf5-57536), 3 750 € : Taille 58 incompatible
+- [SPECIALIZED TARMAC SL7 S-WORKS 2020](https://buycycle.com/fr-fr/product/tarmac-73934), 3 290 € : Taille 58 incompatible
+- [SCOTT FOIL RC 20 2023](https://buycycle.com/fr-fr/product/foil-shimano-105-di2-13440), 4 000 € : Groupe non retenu (SRAM AXS)
+- [Superior X-ROAD 9.7 GF 2024](https://buycycle.com/fr-fr/product/x-road-97-gf-2024-96865), 3 499 € : Taille L incompatible
+- [Colnago V4RS Colnago 2023](https://buycycle.com/fr-fr/product/v4rs-55085), 3 199 € : Groupe non retenu (SRAM AXS)
+- [BMC Teammachine SLR02 DISC THREE 2020](https://buycycle.com/fr-fr/product/teammachine-slr02-disc-three-2020-95085), 1 500 € : Taille 54 incompatible
+- [Wilier CENTO10 SL Shimano Ultegra 2023](https://buycycle.com/fr-fr/product/cento10-sl-shimano-ultegra-34166), 2 250 € : Taille L incompatible
+- [Bianchi Oltre XR3 Ultegra 2021](https://buycycle.com/fr-fr/product/oltre-xr3-ultegra-2021-29639), 2 200 € : Taille L incompatible
+- [Giant TCR Advanced Disc 1+ Pro Compact 2022](https://buycycle.com/fr-fr/product/tcr-advanced-disc-1-pro-compact-2022-68696), 1 500 € : Taille ? incompatible
+- [Merida SCULTURA 4000 2025](https://buycycle.com/fr-fr/product/scultura-4000-2025-98303), 1 570 € : Groupe non retenu (105 mécanique)
+- [Bianchi Oltre Comp Ultegra Di2 2024](https://buycycle.com/fr-fr/product/oltre-comp-ultegra-di2-2024-96843), 3 290 € : Taille 55 incompatible
+- [Orbea Orca 2025](https://buycycle.com/fr-fr/product/orca-71223), 4 200 € : Taille 55 incompatible
+- [Van rysel rcr Sram force 2026](https://buycycle.com/fr-fr/product/rcr-76362), 3 600 € : Groupe non retenu (SRAM AXS)
+- [Orbea ORCA AERO M20iLTD 2022](https://buycycle.com/fr-fr/product/orca-aero-m20iltd-2022-53929), 2 999 € : Taille 55 incompatible
+- [Scott cott Addict RC 30 (2022) – Taille L (56) – SRAM Rival eTap AXS – Roues DT Swiss ERC 1600 (45 mm)](https://buycycle.com/fr-fr/product/cott-addict-rc-30-2022-taille-l-56-sram-rival-etap-axs-roues-dt-swiss-erc-1600-45-mm6b2edd156c523-69886), 3 500 € : Groupe non retenu (SRAM AXS)
+- [Canyon Endurace CF SLX Disc 8.0 eTap 2020](https://buycycle.com/fr-fr/product/endurace-cf-slx-disc-80-etap-2020-92664), 2 600 € : Taille L incompatible
+- [BMC Teammachine 2023](https://buycycle.com/fr-fr/product/bmc-teammachine6b2eb416bac95-73573), 3 250 € : Taille L incompatible
+- [Giant TCR Advanced SL Size MD/LG Sram Force AXS w/PM 2025](https://buycycle.com/fr-fr/product/tcr-advanced-sl6b2eae4eabcba-60719), 4 475 € : Taille 55 incompatible
+- [Giant TCR Advanced Pro Disc 0 Di2 2023](https://buycycle.com/fr-fr/product/tcr-advanced-pro-disc-0-di2-2023-42319), 2 750 € : Taille ? incompatible
+- [Ridley Fenix SL Disc - Shimano Ultegra Di2 2020](https://buycycle.com/fr-fr/product/fenix-sl-disc-shimano-ultegra-di2-2020-74189), 2 000 € : Taille 53 incompatible
+- [Scott Addict RC 30 2025](https://buycycle.com/fr-fr/product/addict-rc-30-2025-23895), 2 800 € : Taille L incompatible
+- [Canyon Aeroad SRAM Rival ETap AXS 2023](https://buycycle.com/fr-fr/product/aeroad-sram-rival-etap-axs-28598), 3 600 € : Groupe non retenu (SRAM AXS)
+- [Giant TCR Advanced, Pro Disc 0 2021](https://buycycle.com/fr-fr/product/tcr-advanced-pro-disc-0-2021-72669), 3 000 € : Taille ? incompatible
+- [Trek Émonda SLR 7 2024](https://buycycle.com/fr-fr/product/emonda-slr-7-2024-63862), 4 500 € : Taille 54 incompatible
+- [Python Envision 2024 team bike](https://buycycle.com/fr-fr/product/envision6b2e930c437d2-57494), 2 500 € : Taille L incompatible
+- [Wilier 0 SLR T.S Ultegra Di2](https://www.troc-velo.com/fr-fr/annonce/wilier-0-slr-t-s-ultegra-di2-4332491), 3 999 € : Taille S incompatible
+- [Canyon Aeroad CF SL 2019 – Taille M – Ultegra Di2 – Roues DT Swiss Carbone + Campagnolo Zonda](https://www.troc-velo.com/fr-fr/annonce/canyon-aeroad-cf-sl-2019-taille-m-ultegra-di2-roues-dt-swiss-carbone-campagnolo-zonda-4332309), 2 250 € : Freins à patins
+- [Speedmax CFR](https://www.troc-velo.com/fr-fr/annonce/speedmax-cfr-4332059), 4 500 € : Type hors critères (Contre-la-montre / triathlon)
+- [Vélo de route et gravel look optimum 765+](https://www.troc-velo.com/fr-fr/annonce/velo-de-route-et-gravel-look-optimum-765-4332414), 1 700 € : Groupe non retenu (105 mécanique)
+
 ## Vendredi 25 décembre 2026
 
 - Crédit Apify consommé ce mois-ci avant la collecte : 1,71 $ sur 5,00 $.
